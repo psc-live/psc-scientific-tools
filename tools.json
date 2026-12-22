@@ -305,11 +305,11 @@
     "name": "gnuplot",
     "description": "Scientific plotting",
     "url": "https://gnuplot.info/",
-    "access": "Freely distributed; verify licence conditions",
+    "access": "Freeware under the project's own gnuplot licence; not GNU GPL; redistribution of modified versions has conditions",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official gnuplot FAQ checked 2026-12-22: gnuplot is freely distributable under its own copyright/licence terms, not the GNU GPL. Modified-source redistribution is restricted; some source files are dual-licensed. Windows, Linux and macOS are supported. Source: https://gnuplot.info/FAQ.pdf"
   },
   {
     "id": "PSC-027",
@@ -449,11 +449,11 @@
     "name": "NIST Chemistry WebBook",
     "description": "Thermochemical/spectroscopic data",
     "url": "https://webbook.nist.gov/",
-    "access": "Free public access; data reuse conditions apply",
+    "access": "Public access; NIST data are subject to NIST disclaimers and Standard Reference Data/copyright conditions",
     "level": "All",
     "platform": "Web",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "NIST Chemistry WebBook and NIST copyright/disclaimer pages checked 2026-12-22: the WebBook provides public access to physical and chemical property data. NIST notes that some material may be copyrighted and that Standard Reference Data have specific conditions and disclaimers. Source: https://www.nist.gov/copyrights-disclaimers"
   },
   {
     "id": "PSC-039",
@@ -749,11 +749,11 @@
     "name": "PulseView (sigrok)",
     "description": "Graphical interface for capturing and analysing digital logic-analyser, oscilloscope and mixed-signal traces, with protocol decoding support.",
     "url": "https://sigrok.org/wiki/PulseView",
-    "access": "Free and open source; GNU GPL v3 or later",
+    "access": "Free and open source; GNU GPL version 3",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux; supported device list varies",
-    "status": "Pre-publication review required",
-    "verification": "The sigrok project documents PulseView as its Qt-based logic-analyser/oscilloscope interface. Confirm supported hardware, firmware, capture drivers and release compatibility before selecting an instrument."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "sigrok project repository metadata checked 2026-12-22 identifies PulseView under GPL-3.0. Official download listings include Windows, macOS and Linux builds; stable and nightly packages should be distinguished when selecting a release. Source: https://sigrok.org/wiki/PulseView"
   },
   {
     "id": "PSC-064",
@@ -843,13 +843,13 @@
     "id": "PSC-071",
     "category": "Astronomy & Space Science",
     "name": "TOPCAT",
-    "description": "Interactive graphical tool for visualising, analysing and cross-matching astronomical tabular catalogues, including large survey datasets.",
+    "description": "Interactive viewer and editor for astronomical catalogues and large tabular datasets",
     "url": "https://www.star.bristol.ac.uk/~mbt/topcat/",
-    "access": "Free software; licence and redistribution terms to verify",
+    "access": "Free and open source; GNU General Public License (some library code LGPL)",
     "level": "Intermediate–Advanced",
-    "platform": "Java; Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "The project documentation describes TOPCAT as an astronomical catalogue analysis tool. Confirm the current release, Java requirements, supported table formats and licence before deployment."
+    "platform": "Windows/macOS/Linux and other Java SE platforms; Java 8 or later",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official TOPCAT site checked 2026-12-22: current release 4.10-8 (21 August 2026) supports Java SE 8+ and runs across Windows, macOS and Linux; the program is GPL-licensed, with some library code under LGPL. Source: https://www.star.bristol.ac.uk/~mbt/topcat/"
   },
   {
     "id": "PSC-072",
@@ -869,11 +869,11 @@
     "name": "NASA Astrophysics Data System (ADS)",
     "description": "Literature discovery and bibliographic database for astronomy, astrophysics and physics, with linked publications, citations and research metadata.",
     "url": "https://ui.adsabs.harvard.edu/",
-    "access": "Free search access; account/API terms and rate limits apply",
+    "access": "Free literature search; API access requires an API token and is subject to usage/rate-limit policies",
     "level": "All",
     "platform": "Web/API",
-    "status": "Pre-publication review required",
-    "verification": "NASA ADS is an established bibliographic service for astronomy and physics. Review current API access, authentication, rate limits, data-use terms and citation practices."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official NASA Astrophysics Data System API documentation checked 2026-12-22: the developer API supports search, metrics and export functions; users can obtain an API token and must observe the published API rate-limit policy. Source: https://ui.adsabs.harvard.edu/help/api/"
   },
   {
     "id": "PSC-074",
@@ -917,11 +917,11 @@
     "name": "GNU Scientific Library (GSL)",
     "description": "Numerical C library offering routines for mathematical functions, random numbers, statistics, linear algebra, integration, differential equations and optimisation.",
     "url": "https://www.gnu.org/software/gsl/",
-    "access": "Free software; GNU GPL",
+    "access": "Free software; GNU General Public License (GPL)",
     "level": "Advanced",
     "platform": "C; Unix-like systems and supported ports",
-    "status": "Pre-publication review required",
-    "verification": "The GNU project documents GSL numerical routines and source distribution. Confirm current release, compiler/platform requirements and GPL obligations for the intended use."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official GNU Scientific Library reference manual checked 2026-12-22: GSL is a C numerical-computing library whose source code is distributed under the GNU GPL. The manual covers numerical routines including linear algebra, FFTs, statistics, integration and differential equations. Source: https://www.gnu.org/software/gsl/doc/latex/gsl-ref.pdf"
   },
   {
     "id": "PSC-078",
