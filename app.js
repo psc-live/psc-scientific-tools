@@ -8,7 +8,8 @@ const categories = [
  ["Research & Academic Productivity","Literature discovery, writing and research workflows","▤"],
  ["Scientific Databases & Repositories","Scientific reference data, repositories and datasets","▦"],
  ["AI & Machine Learning for Science","Machine learning, deep learning and reproducible model workflows","✦"],
- ["Medical & Health Physics","Medical imaging, radiotherapy, radiation dosimetry and radiation protection tools","✚"]
+ ["Medical & Health Physics","Medical imaging, radiotherapy, radiation dosimetry and radiation protection tools","✚"],
+ ["Agricultural Science & Precision Farming","Crop modelling, soil and water systems, remote sensing and precision agriculture","♧"]
 ];
 let tools=[], activeCategory="";
 const $=id=>document.getElementById(id);
@@ -24,4 +25,4 @@ $("closeDialog").addEventListener("click",()=>$("toolDialog").close());$("toolDi
 ["categoryFilter","levelFilter","accessFilter"].forEach(id=>$(id).addEventListener("change",()=>{if(id==="categoryFilter"){activeCategory=$(id).value;renderCategories()}renderTools()}));
 searchInput.addEventListener("input",renderTools);$("clearFilters").addEventListener("click",()=>{searchInput.value="";$("categoryFilter").value="";$("levelFilter").value="";$("accessFilter").value="";activeCategory="";renderCategories();renderTools()});
 document.addEventListener("keydown",e=>{if(e.key==="/"&&!["INPUT","TEXTAREA"].includes(document.activeElement.tagName)){e.preventDefault();searchInput.focus()}});
-fetch("tools.json?v=20261222-medphys1").then(r=>{if(!r.ok)throw new Error("Could not load catalogue");return r.json()}).then(data=>{tools=data;populateFilters();renderCategories();renderTools();toolGrid.setAttribute("aria-busy","false")}).catch(()=>{toolGrid.setAttribute("aria-busy","false");$("resultCount").textContent="Catalogue could not be loaded. Please refresh the page.";});
+fetch("tools.json?v=20261222-agri1").then(r=>{if(!r.ok)throw new Error("Could not load catalogue");return r.json()}).then(data=>{tools=data;populateFilters();renderCategories();renderTools();toolGrid.setAttribute("aria-busy","false")}).catch(()=>{toolGrid.setAttribute("aria-busy","false");$("resultCount").textContent="Catalogue could not be loaded. Please refresh the page.";});
