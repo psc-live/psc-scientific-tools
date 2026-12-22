@@ -512,8 +512,8 @@
     "access": "Open source; Apache License 2.0",
     "level": "Advanced",
     "platform": "Python; platform and accelerator support vary",
-    "status": "Pre-publication review required",
-    "verification": "Official project documentation identified. Confirm current release, platform support and licence details before marking PSC reviewed."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official TensorFlow repository and package source checked 2026-12-22: TensorFlow is an open-source machine-learning platform distributed under Apache License 2.0. Supported builds and accelerator combinations vary by operating system and release. Source: https://github.com/tensorflow/tensorflow"
   },
   {
     "id": "PSC-044",
@@ -524,8 +524,8 @@
     "access": "Open source; Apache License 2.0",
     "level": "Intermediate–Advanced",
     "platform": "Python; backend-dependent",
-    "status": "Pre-publication review required",
-    "verification": "Official project documentation identified. Confirm current release, backend compatibility and licence details before marking PSC reviewed."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Keras project repository checked 2026-12-22: Keras is distributed under Apache License 2.0. Keras 3 supports multiple backends, including JAX, TensorFlow and PyTorch; backend support and dependencies should be checked for the chosen environment. Source: https://github.com/keras-team/keras"
   },
   {
     "id": "PSC-045",
@@ -620,8 +620,8 @@
     "access": "Free and open source; GNU GPL",
     "level": "Advanced",
     "platform": "Linux/macOS; parallel CPU and supported GPU builds",
-    "status": "Pre-publication review required",
-    "verification": "Official project documentation identified. Confirm build options, basis sets, pseudopotentials, computational requirements and method-specific references before use."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official CP2K project pages checked 2026-12-22: source code is freely available under the GPL; the project describes quantum-chemistry and solid-state atomistic simulation capabilities. Platform installation routes differ; precompiled optimized single-node builds are listed for Linux. Source: https://www.cp2k.org/download/"
   },
   {
     "id": "PSC-053",
@@ -632,8 +632,8 @@
     "access": "Free and open source; GNU LGPL",
     "level": "Intermediate–Advanced",
     "platform": "Python; cross-platform",
-    "status": "Pre-publication review required",
-    "verification": "Official ASE documentation identified. Confirm current Python requirements, calculator interfaces and the licence of any external simulation engine used."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official ASE documentation checked 2026-12-22: ASE is a set of Python tools and modules for setting up, manipulating, running, visualizing and analysing atomistic simulations; code is available under the GNU LGPL. Source: https://ase.gitlab.io/ase/"
   },
   {
     "id": "PSC-054",
@@ -641,11 +641,11 @@
     "name": "GROMACS",
     "description": "High-performance molecular-dynamics package widely used for biomolecules, polymers and other molecular systems, with trajectory-analysis tools.",
     "url": "https://www.gromacs.org/",
-    "access": "Free and open source; GNU LGPL v2.1 or later",
+    "access": "Free and open source; GNU LGPL version 2.1 or later",
     "level": "Advanced",
     "platform": "Linux/macOS/Windows builds; hardware acceleration varies",
-    "status": "Pre-publication review required",
-    "verification": "Official project website and documentation identified. Match the manual to the installed release and verify force-field choices, system preparation and required citations."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "GROMACS 2026.1 official documentation checked 2026-12-22: the entire GROMACS package is available under GNU LGPL v2.1 or later. Windows and GPU/accelerator support depend on the selected build and hardware. Source: https://manual.gromacs.org/documentation/current/"
   },
   {
     "id": "PSC-055",
