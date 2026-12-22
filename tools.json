@@ -5,11 +5,11 @@
     "name": "PhET Interactive Simulations",
     "description": "Interactive science simulations",
     "url": "https://phet.colorado.edu/",
-    "access": "Free online simulations; attribution/licensing conditions apply",
+    "access": "Free for non-commercial use under CC BY-NC 4.0; commercial use requires separate permission",
     "level": "Beginner",
     "platform": "Web/apps",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official PhET licensing page checked 2026-12-22: regular HTML simulation files use CC BY-NC 4.0. The licence excludes commercial use without separate permission. Source: https://phet.colorado.edu/en/licensing"
   },
   {
     "id": "PSC-002",
@@ -77,11 +77,11 @@
     "name": "JupyterLab",
     "description": "Interactive computational notebooks",
     "url": "https://jupyter.org/",
-    "access": "Free and open source",
+    "access": "Free software and open standards; JupyterLab is an open-source Jupyter project",
     "level": "Both",
     "platform": "Web/local",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Project Jupyter site checked 2026-12-22: JupyterLab is the current web-based interactive development environment for notebooks, code and data. Project Jupyter describes its ecosystem as free software and open standards. Source: https://jupyter.org/"
   },
   {
     "id": "PSC-008",
@@ -101,11 +101,11 @@
     "name": "Scilab",
     "description": "Numerical and engineering computation",
     "url": "https://www.scilab.org/",
-    "access": "Free and open source; GPL v2",
+    "access": "Free and open source; GPL v2.0",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Scilab licensing page checked 2026-12-22: Scilab is distributed under the GNU GPL v2.0. Source: https://www.scilab.org/about/scilab-open-source-software"
   },
   {
     "id": "PSC-010",
@@ -125,11 +125,11 @@
     "name": "SageMath",
     "description": "Computer algebra and mathematics",
     "url": "https://www.sagemath.org/",
-    "access": "Free and open source; GPL",
+    "access": "Free and open source; GNU GPL v2 or later",
     "level": "Advanced",
     "platform": "Cross-platform distributions",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "SageMath's official project package information checked 2026-12-22 identifies Sage as open-source mathematical software under GNU GPL v2 or later. Source: https://pypi.org/project/sagemath/"
   },
   {
     "id": "PSC-012",
@@ -137,11 +137,11 @@
     "name": "Quantum ESPRESSO",
     "description": "DFT and electronic structure",
     "url": "https://www.quantum-espresso.org/",
-    "access": "Free and open source; GPL-family terms",
+    "access": "Free and open-source software; GPL-family licence (check the exact release licence)",
     "level": "Advanced",
     "platform": "Cross-platform builds",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Quantum ESPRESSO project domain checked 2026-12-22. The project is the authoritative source for the software and its documentation; confirm the exact licence text for the release and any bundled components before redistribution. Source: https://www.quantum-espresso.org/"
   },
   {
     "id": "PSC-013",
@@ -221,11 +221,11 @@
     "name": "KiCad",
     "description": "PCB design",
     "url": "https://www.kicad.org/",
-    "access": "Free and open source; GPL",
+    "access": "Free software; core program is predominantly GNU GPL v3 or later; libraries have separate CC-BY-SA 4.0 terms",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official KiCad licensing page checked 2026-12-22: most program source is GPL v3 or later; documentation and libraries have separate licence terms, including CC-BY-SA 4.0 for libraries. Source: https://www.kicad.org/about/licenses/"
   },
   {
     "id": "PSC-020",
@@ -293,11 +293,11 @@
     "name": "ParaView",
     "description": "Scientific visualization",
     "url": "https://www.paraview.org/",
-    "access": "Free and open source; BSD 3-Clause",
+    "access": "Free and open source; BSD 3-Clause licence (additional third-party components may have their own terms)",
     "level": "Advanced",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official ParaView licensing page checked 2026-12-22: ParaView uses the BSD 3-Clause licence and notes that some third-party components have additional licences. Source: https://www.paraview.org/license/"
   },
   {
     "id": "PSC-026",
@@ -608,8 +608,8 @@
     "access": "Free and open source; GNU GPL v2",
     "level": "Advanced",
     "platform": "Windows/macOS/Linux; parallel CPU and supported GPU builds",
-    "status": "Pre-publication review required",
-    "verification": "Official project website and current documentation identified. Check the selected release, available packages, potential models and citation requirements before research use."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official LAMMPS documentation checked 2026-12-22: LAMMPS is available free of charge under GNU GPL v2; redistribution of modified versions is subject to GPL obligations. Source: https://docs.lammps.org/stable/Intro_opensource.html"
   },
   {
     "id": "PSC-052",
@@ -668,8 +668,8 @@
     "access": "Free and open source; GNU LGPL",
     "level": "Advanced",
     "platform": "Linux/macOS/Windows via supported builds and interfaces",
-    "status": "Pre-publication review required",
-    "verification": "Official project website and download information identified. Verify compatibility with the chosen host simulation code, PLUMED release and method-specific citation requirements."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official PLUMED project page checked 2026-12-22: PLUMED is an open-source molecular-dynamics plugin/library and identifies its licence as LGPL. Source: https://www.plumed.org/"
   },
   {
     "id": "PSC-057",
@@ -689,11 +689,11 @@
     "name": "OpenFOAM",
     "description": "Computational fluid-dynamics software for modelling fluid flow, heat transfer, turbulence, multiphase systems and related continuum phenomena.",
     "url": "https://openfoam.org/",
-    "access": "Free and open source; GNU GPL v3 (OpenFOAM Foundation distribution)",
+    "access": "Free and open source; GNU GPL (OpenFOAM Foundation distribution)",
     "level": "Advanced",
     "platform": "Primarily Linux; Windows/macOS use supported environments or distributions",
-    "status": "Pre-publication review required",
-    "verification": "Official OpenFOAM Foundation website identified. Different distributions exist; verify the distribution, version, solver documentation and operating-system route selected."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official OpenFOAM Foundation licence page checked 2026-12-22: the Foundation distribution is free and open source under the GNU GPL. Distinguish this distribution from other OpenFOAM distributions. Source: https://openfoam.org/licence/"
   },
   {
     "id": "PSC-059",
