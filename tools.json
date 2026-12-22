@@ -65,11 +65,11 @@
     "name": "Python",
     "description": "Scientific programming",
     "url": "https://www.python.org/",
-    "access": "Open source; PSF licence",
+    "access": "Open source; Python Software Foundation License Version 2 (with some separately licensed components)",
     "level": "Both",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Python Software Foundation and CPython licensing documentation checked 2026-12-22: Python software and documentation are licensed under PSF License Version 2; incorporated third-party components may carry separate licences. Source: https://github.com/python/cpython/blob/main/Doc/license.rst"
   },
   {
     "id": "PSC-007",
@@ -88,12 +88,12 @@
     "category": "Scientific Computing",
     "name": "GNU Octave",
     "description": "Numerical computation and plotting",
-    "url": "https://octave.org/",
-    "access": "Free and open source; GPL",
+    "url": "https://gnu-octave.github.io/",
+    "access": "Free software; GNU General Public License (GPL)",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official GNU Octave project site checked 2026-12-22: Octave is free software under the GNU GPL and supports GNU/Linux, macOS, BSD and Microsoft Windows. Official project site: https://gnu-octave.github.io/"
   },
   {
     "id": "PSC-009",
@@ -197,11 +197,11 @@
     "name": "Avogadro",
     "description": "Molecular modelling and visualization",
     "url": "https://avogadro.cc/",
-    "access": "Free and open source; verify release licence",
+    "access": "Free and open source; BSD 3-Clause licence",
     "level": "Beginner–Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Avogadro project site checked 2026-12-22: source code and documentation are available under the permissive BSD 3-Clause licence; the project supports Windows, Linux and macOS. Source: https://avogadro.cc/"
   },
   {
     "id": "PSC-018",
@@ -257,11 +257,11 @@
     "name": "Fritzing",
     "description": "Electronics prototyping",
     "url": "https://fritzing.org/",
-    "access": "Open-source project; compiled downloads may be paid",
+    "access": "Open-source source code under GNU GPL v3; documentation and breadboard graphics use separate CC BY-SA terms",
     "level": "Beginner–Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Fritzing FAQ checked 2026-12-22: source code is GNU GPL v3; documentation and breadboard-view graphics are under Creative Commons Attribution-ShareAlike. Confirm download/payment terms separately. Source: https://fritzing.org/faq/"
   },
   {
     "id": "PSC-023",
@@ -317,11 +317,11 @@
     "name": "Veusz",
     "description": "Publication-quality plotting",
     "url": "https://veusz.github.io/",
-    "access": "Free software; GPL",
+    "access": "Free software; GNU GPL version 2 or later",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Veusz project's official source repository checked 2026-12-22: the scientific plotting application is licensed under GPL version 2 or later. Source: https://github.com/veusz/veusz"
   },
   {
     "id": "PSC-028",
@@ -329,23 +329,23 @@
     "name": "Stellarium",
     "description": "Desktop planetarium",
     "url": "https://stellarium.org/",
-    "access": "Free and open source; GPL",
+    "access": "Free and open source; GNU General Public License (GPL)",
     "level": "Beginner",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Stellarium project's official repository and FAQ checked 2026-12-22: Stellarium is free, open-source planetarium software distributed under the GNU GPL. Source: https://github.com/Stellarium/stellarium"
   },
   {
     "id": "PSC-029",
     "category": "Astronomy & Space Science",
     "name": "Celestia",
     "description": "3D space exploration",
-    "url": "https://celestia.space/",
-    "access": "Free/open-source project; verify release licence",
+    "url": "https://celestiaproject.space/",
+    "access": "Free and open source; GNU GPL version 2 or later",
     "level": "Beginner–Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Celestia project's official repository checked 2026-12-22: the software is distributed under GNU GPL version 2 or, at the user's option, any later version. The project identifies celestiaproject.space as its website. Source: https://github.com/CelestiaProject/Celestia"
   },
   {
     "id": "PSC-030",
@@ -353,11 +353,11 @@
     "name": "Astropy",
     "description": "Astronomy Python library",
     "url": "https://www.astropy.org/",
-    "access": "Open source; BSD 3-Clause",
+    "access": "Open source; BSD 3-Clause licence",
     "level": "Advanced",
     "platform": "Python/cross-platform",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Astropy project page checked 2026-12-22: the Astropy core package is licensed under a three-clause BSD licence. Affiliated packages may be separately maintained and licensed. Source: https://www.astropy.org/about"
   },
   {
     "id": "PSC-031",
