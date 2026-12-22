@@ -6,7 +6,7 @@ A static, data-driven directory for scientific software, online tools, databases
 - `index.html` — directory interface and metadata
 - `styles.css` — responsive navy/cyan visual system
 - `app.js` — search, filters, category cards and detail dialog
-- `tools.json` — 87-entry catalogue (PSC-001 to PSC-087)
+- `tools.json` — 96-entry catalogue (PSC-001 to PSC-096)
 
 ## Deploy with GitHub Pages
 1. In repository Settings → Pages, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
@@ -17,7 +17,7 @@ The catalogue is a discovery resource, not an endorsement. As of 22 December 202
 
 ## Categories
 
-The directory currently contains ten categories, including Medical & Health Physics. The Medical & Health Physics section covers medical imaging, radiotherapy, radiation transport, dosimetry and radiation-protection research tools.
+The directory currently contains eleven categories, including Medical & Health Physics and Agricultural Science & Precision Farming. The agricultural category covers crop simulation, soil and water systems, remote sensing, drone mapping and agroclimatology data.
 
 ## Updating the catalogue
 Edit `tools.json`. Preserve unique sequential PSC IDs and valid category names. Keep each record's fields: `id`, `category`, `name`, `description`, `url`, `access`, `level`, `platform`, `status`, `verification`, and `levels` (an array containing one or more of Beginner, Intermediate, Advanced).
