@@ -13,7 +13,7 @@ A static, data-driven directory for scientific software, online tools, databases
 2. Expected URL: https://psc-live.github.io/psc-scientific-tools/
 
 ## Important editorial status
-The catalogue is a discovery resource, not an endorsement. All 80 entries currently carry the status “Pre-publication review required”. Before changing an entry to verified, check the provider's official destination, current release, exact licence, pricing, operating-system compatibility, and usage restrictions. Keep the verification note specific to the tool and document the date and source of the check.
+The catalogue is a discovery resource, not an endorsement. As of 22 December 2026, 78 of 80 entries have been checked against official project/provider sources; XCrySDen and WRF remain pending further verification. A source review does not constitute a legal opinion or an endorsement. Before using or redistributing software, consult the provider's current release notes, exact licence, pricing, operating-system compatibility, and usage restrictions. Each reviewed entry records the source and review date where available.
 
 ## Updating the catalogue
 Edit `tools.json`. Preserve unique sequential PSC IDs and valid category names. Keep each record's fields: `id`, `category`, `name`, `description`, `url`, `access`, `level`, `platform`, `status`, `verification`.
