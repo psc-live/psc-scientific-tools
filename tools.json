@@ -488,8 +488,8 @@
     "access": "Open source; BSD 3-Clause licence",
     "level": "Intermediate",
     "platform": "Python; Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official project documentation identified. Confirm current release, dependencies and licence details before marking PSC reviewed."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official scikit-learn project metadata and README checked 2026-12-22: scikit-learn is distributed under the 3-Clause BSD licence. Its current package metadata specifies Python 3.12 or later; users should check current installation requirements. Source: https://github.com/scikit-learn/scikit-learn"
   },
   {
     "id": "PSC-042",
@@ -497,11 +497,11 @@
     "name": "PyTorch",
     "description": "Deep learning framework for tensor computation, neural networks and research model development.",
     "url": "https://pytorch.org/",
-    "access": "Open source; BSD-style licence",
+    "access": "Open source; main project under BSD 3-Clause; bundled third-party components may use additional licences",
     "level": "Advanced",
     "platform": "Python; Windows/macOS/Linux; supported accelerators vary",
-    "status": "Pre-publication review required",
-    "verification": "Official project website identified. Confirm current release, hardware support and licence details before marking PSC reviewed."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "PyTorch project metadata checked 2026-12-22: the main project licence is BSD 3-Clause, while the distribution records multiple licences for third-party components. Source: https://github.com/pytorch/pytorch"
   },
   {
     "id": "PSC-043",
@@ -533,11 +533,11 @@
     "name": "MLflow",
     "description": "Tools for tracking machine-learning experiments, evaluating models and managing model lifecycles.",
     "url": "https://mlflow.org/",
-    "access": "Open source; Apache License 2.0",
+    "access": "Free and open source; Apache License 2.0",
     "level": "Intermediate–Advanced",
     "platform": "Python; local and server deployments",
-    "status": "Pre-publication review required",
-    "verification": "Official project documentation identified. Confirm current release, deployment requirements and licence details before marking PSC reviewed."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official MLflow site checked 2026-12-22: MLflow identifies itself as open source under Apache License 2.0. Source: https://mlflow.org/"
   },
   {
     "id": "PSC-046",
@@ -548,8 +548,8 @@
     "access": "Open source; Apache License 2.0",
     "level": "Intermediate–Advanced",
     "platform": "Python, R and other supported interfaces",
-    "status": "Pre-publication review required",
-    "verification": "Official project website identified. Confirm current release, supported interfaces and licence details before marking PSC reviewed."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official XGBoost project repository checked 2026-12-22: the project is distributed under Apache License 2.0. Source: https://github.com/dmlc/xgboost"
   },
   {
     "id": "PSC-047",
@@ -568,12 +568,12 @@
     "category": "Materials & Molecular Science",
     "name": "System Advisor Model (SAM)",
     "description": "Techno-economic modelling of photovoltaic, storage and other energy-generation systems.",
-    "url": "https://sam.nrel.gov/",
-    "access": "Free software; open-source code available",
+    "url": "https://sam.nlr.gov/",
+    "access": "Free desktop application; open-source code under BSD 3-Clause (some bundled libraries have separate licences)",
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official NREL project website identified. Confirm current release, system requirements and model assumptions before use."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official SAM Open Source page checked 2026-12-22: source code is publicly available under BSD 3-Clause; the desktop application is free and official releases are provided for Windows, macOS and Linux. Some included libraries have separate terms. Source: https://sam.nlr.gov/sam-open-source"
   },
   {
     "id": "PSC-049",
@@ -596,8 +596,8 @@
     "access": "Open source; BSD 3-Clause licence",
     "level": "Intermediate–Advanced",
     "platform": "Python; cross-platform",
-    "status": "Pre-publication review required",
-    "verification": "Official documentation identified. Confirm current release, dependencies and licence details before marking PSC reviewed."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "pvlib-python project metadata checked 2026-12-22: the package is licensed under BSD-3-Clause and is classified as OS independent. Source: https://pypi.org/project/pvlib/"
   },
   {
     "id": "PSC-051",
