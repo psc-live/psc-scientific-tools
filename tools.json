@@ -232,12 +232,12 @@
     "category": "Electronics & Instrumentation",
     "name": "LTspice",
     "description": "Analog circuit simulation",
-    "url": "https://www.analog.com/ltspice",
-    "access": "Free proprietary software",
+    "url": "https://ltspice.analog.com/",
+    "access": "Free to download and use under Analog Devices' proprietary software licence; redistribution and modification are restricted",
     "level": "Intermediate",
-    "platform": "Windows/macOS",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "platform": "Windows 10/11 x64 and macOS; Windows ARM64 availability varies by release",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Analog Devices' official LTspice site and software licence checked 2026-12-22: LTspice is free to use for circuit simulation but remains proprietary; the licence restricts redistribution and modification. Current site lists Windows 10/11 x64 and macOS builds. Source: https://ltspice.analog.com/"
   },
   {
     "id": "PSC-021",
@@ -413,11 +413,11 @@
     "name": "arXiv",
     "description": "Research preprint repository",
     "url": "https://arxiv.org/",
-    "access": "Free access; repository policies apply",
+    "access": "Free access to preprints; authors select submission licences and retain/assign rights according to the chosen terms; metadata is CC0 1.0",
     "level": "All",
     "platform": "Web",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official arXiv licensing documentation checked 2026-12-22: arXiv metadata uses CC0 1.0; article reuse rights depend on the licence selected by the author and applicable copyright permissions. Source: https://github.com/arXiv/arxiv-docs/blob/develop/source/help/license/index.md"
   },
   {
     "id": "PSC-036",
@@ -459,13 +459,13 @@
     "id": "PSC-039",
     "category": "Scientific Databases & Repositories",
     "name": "NOMAD",
-    "description": "Materials data repository",
+    "description": "Open materials-science data infrastructure for publishing, exploring and reusing research data",
     "url": "https://nomad-lab.eu/",
-    "access": "Open research platform; data/software terms vary",
+    "access": "NOMAD hosted platform is free and open to all; published datasets are available under CC BY 4.0; software/self-hosting terms should be checked separately",
     "level": "Advanced",
     "platform": "Web/API",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "NOMAD and FAIRmat project information checked 2026-12-22: the hosted NOMAD Central Platform is free and open to all; published research data can be downloaded and reused under CC BY 4.0. Software deployment and plugin terms should be checked separately. Sources: https://about.nomad-lab.eu/ and https://nomad-coe.eu/nomad-lab/nomad-nomad-lab"
   },
   {
     "id": "PSC-040",
@@ -557,11 +557,11 @@
     "name": "SCAPS-1D",
     "description": "One-dimensional numerical simulation of thin-film and other semiconductor solar-cell structures.",
     "url": "https://scaps.elis.ugent.be/",
-    "access": "Free academic software; usage conditions apply",
+    "access": "Free to the photovoltaic research community subject to an access request; redistribution/resale is prohibited and published results should cite SCAPS",
     "level": "Advanced",
     "platform": "Windows",
-    "status": "Pre-publication review required",
-    "verification": "Official University of Ghent project page identified. The published page describes SCAPS 3.8 (May 2020); verify current distribution, eligibility and usage conditions before use."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official University of Ghent SCAPS page checked 2026-12-22: access is provided to the PV research community on request; users must not sell or redistribute the software and should cite SCAPS when publishing results. The page headline describes SCAPS 3.8 (May 2020), while its history also lists later 3.3.11 updates (2024); confirm the exact current build with the maintainers before installation. Source: https://scaps.elis.ugent.be/"
   },
   {
     "id": "PSC-048",
@@ -584,8 +584,8 @@
     "access": "Free and open source; BSD 3-Clause licence",
     "level": "Advanced",
     "platform": "Python; Windows executable also documented",
-    "status": "Pre-publication review required",
-    "verification": "Official NIST documentation identified. Confirm current maintenance status, dependencies and example workflows before use."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official NIST Sesame page checked 2026-12-22: Sesame is an open-source 1D/2D drift-diffusion-Poisson solver for optoelectronic devices, including solar cells and LEDs, distributed under the 3-Clause BSD licence. A compiled Windows version and tutorials are provided. Source: https://pages.nist.gov/sesame/"
   },
   {
     "id": "PSC-050",
