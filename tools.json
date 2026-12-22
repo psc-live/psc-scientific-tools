@@ -1238,5 +1238,112 @@
     "levels": [
       "Advanced"
     ]
+  },
+  {
+    "id": "PSC-081",
+    "category": "Medical & Health Physics",
+    "name": "Geant4",
+    "description": "Monte Carlo toolkit for simulating the passage of particles and ionising radiation through matter; used in detector studies, radiation transport and medical-physics research.",
+    "url": "https://geant4.web.cern.ch/",
+    "access": "Free and open source under the Geant4 Software License; review the licence conditions and third-party dataset terms.",
+    "level": "Advanced",
+    "platform": "Linux, macOS and Windows; source builds and selected binary releases",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Geant4 project and download pages checked 2026-12-22: Geant4 is a toolkit for particle transport through matter with applications including medical and space science; release 11.5.0 was published 4 December 2026. Source code and platform-specific binaries are provided. The project uses its own open-source Geant4 Software License; datasets and third-party components have their own terms. Sources: https://geant4.web.cern.ch/ and https://geant4.web.cern.ch/download/.",
+    "levels": [
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-082",
+    "category": "Medical & Health Physics",
+    "name": "OpenGATE (GATE 10)",
+    "description": "Python-based Monte Carlo simulation platform for medical imaging, radiotherapy and radiation dosimetry, including PET, SPECT and CT workflows.",
+    "url": "https://github.com/OpenGATE/opengate",
+    "access": "Free and open source under GNU LGPL v3.0; Geant4 and bundled dependencies have their own terms.",
+    "level": "Advanced",
+    "platform": "Python 3.10–3.14; Linux/macOS and Windows with visualisation limitations",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official OpenGATE repository checked 2026-12-22: GATE 10 provides a Python interface for Monte Carlo simulation of medical imaging, radiotherapy and dosimetry, and identifies LGPL-3.0 as its licence. The repository documents Python 3.10–3.14 and use of Geant4 11.4.3; on Windows, Qt visualisation is not yet available. Sources: https://github.com/OpenGATE/opengate and https://opengate-python.readthedocs.io/.",
+    "levels": [
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-083",
+    "category": "Medical & Health Physics",
+    "name": "EGSnrc",
+    "description": "Monte Carlo toolkit for modelling photon, electron and positron transport in matter, with applications in radiotherapy, dosimetry and radiation detector studies.",
+    "url": "https://nrc-cnrc.github.io/EGSnrc/",
+    "access": "Free software under GNU Affero General Public License (AGPL); redistribution and modified/networked derivative works carry corresponding obligations.",
+    "level": "Advanced",
+    "platform": "Linux, macOS and Windows; requires Fortran, C and C++ compilers plus GNU make",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official National Research Council Canada EGSnrc documentation checked 2026-12-22: EGSnrc is a Monte Carlo ionising-radiation transport toolkit for photons, electrons and positrons. It is distributed under the GNU Affero General Public License. Installation requires source configuration and compilation, including Fortran, C and C++ compilers and GNU make; Tcl/Tk and Grace are optional. Sources: https://nrc-cnrc.github.io/EGSnrc/ and https://nrc.canada.ca/en/research-development/products-services/software-applications/egsnrc-software-tool-model-radiation-transport.",
+    "levels": [
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-084",
+    "category": "Medical & Health Physics",
+    "name": "matRad",
+    "description": "Research and education toolkit for radiotherapy treatment planning, including photon, proton, helium and carbon-ion modalities, dose calculation and plan optimisation.",
+    "url": "https://matrad.readthedocs.io/en/latest/",
+    "access": "Open-source research software. Current source repository and bundled distribution describe different licence arrangements; check the exact release and third-party component licences.",
+    "level": "Advanced",
+    "platform": "MATLAB or GNU Octave for source; standalone builds for Windows, Linux and macOS (Windows most regularly tested)",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official matRad documentation checked 2026-12-22: documentation identifies version 3.2.3 (September 2026) and describes photon, proton, helium and carbon-ion treatment planning for education and research. MATLAB or Octave can be used for source installation; standalone builds are also available. Important: the current GitHub source LICENSE identifies BSD 3-Clause for the main source tree, while the project website describes the compiled matRad/IPOPT distribution as GPL v3 plus EPL 1.0 components. Verify the exact package licence before redistribution. matRad is explicitly not suitable for clinical use. Sources: https://matrad.readthedocs.io/en/latest/, https://matrad.readthedocs.io/en/stable/setup/requirements.html, https://github.com/e0404/matRad/blob/master/LICENSE.md and https://e0404.github.io/matRad/.",
+    "levels": [
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-085",
+    "category": "Medical & Health Physics",
+    "name": "3D Slicer",
+    "description": "Open-source platform for visualisation, segmentation, registration and quantitative analysis of medical images, including CT, MRI, ultrasound and nuclear-medicine data.",
+    "url": "https://www.slicer.org/",
+    "access": "Free and open source under a BSD-style licence; extensions and external components may carry separate terms.",
+    "level": "Intermediate–Advanced",
+    "platform": "Windows, macOS and Linux",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official 3D Slicer documentation checked 2026-12-22: the platform supports medical-image visualisation, segmentation, registration and quantification across CT, MRI, ultrasound and nuclear medicine, and is available for Windows, macOS and Linux under a BSD-style licence. The project explicitly states that the distributed application is intended for research and is not approved for clinical use. Sources: https://www.slicer.org/ and https://slicer.readthedocs.io/en/latest/user_guide/about.html.",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-086",
+    "category": "Medical & Health Physics",
+    "name": "PyMedPhys",
+    "description": "Python toolkit for medical-physics workflows, including radiotherapy dose and fluence comparison, gamma analysis, DICOM handling, treatment-machine logfile analysis and automation.",
+    "url": "https://pymedphys.com/",
+    "access": "Free and open source; core project code is Apache License 2.0. Distributed third-party data and components have additional notices and terms.",
+    "level": "Intermediate–Advanced",
+    "platform": "Python 3.12–3.14; library, command-line interface and selected graphical workflows",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official PyMedPhys project documentation and repository checked 2026-12-22: PyMedPhys provides Python, CLI and point-and-click interfaces for medical-physics workflows including gamma analysis, DICOM and radiotherapy delivery/logfile data. The project is in beta, so interfaces may change. Its own code is Apache-2.0; bundled third-party content has separate licences/notices. Current repository documentation lists Python 3.12–3.14. Sources: https://pymedphys.com/, https://docs.pymedphys.com/en/latest/ and https://github.com/pymedphys/pymedphys.",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-087",
+    "category": "Medical & Health Physics",
+    "name": "dicompyler-core",
+    "description": "Python library for reading and analysing DICOM radiotherapy data, including RT Structure Sets, RT Dose, dose-volume histograms and independent DVH calculations.",
+    "url": "https://github.com/dicompyler/dicompyler-core",
+    "access": "Free and open source under a BSD licence.",
+    "level": "Advanced",
+    "platform": "Python 3.10+; cross-platform where supported Python dependencies are available",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official dicompyler-core repository and documentation checked 2026-12-22: the library provides DICOM/DICOM RT parsing, dose access and summation, DVH data handling and independent DVH calculation from RT Dose and RT Structure Set files. The project identifies a BSD licence and Python 3.10+ support. It is a developer library rather than a standalone clinical treatment-planning system. Sources: https://github.com/dicompyler/dicompyler-core and https://dicompyler-core.readthedocs.io/en/latest/.",
+    "levels": [
+      "Advanced"
+    ]
   }
 ]
