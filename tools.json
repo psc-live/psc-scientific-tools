@@ -1345,5 +1345,144 @@
     "levels": [
       "Advanced"
     ]
+  },
+  {
+    "id": "PSC-088",
+    "category": "Agricultural Science & Precision Farming",
+    "name": "AquaCrop",
+    "description": "Crop growth and water-productivity modelling; evaluates crop response to water, soil, climate and management, including yield under water-limited conditions.",
+    "url": "https://www.fao.org/aquacrop/software/en/",
+    "access": "FAO-developed software; version 7.3 standard and standalone programmes are downloadable. Consult FAO's current terms for permitted use and redistribution; do not assume an OSI-approved licence.",
+    "level": "Intermediate",
+    "platform": "Windows/Linux/macOS; Python implementation also available",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official FAO software page checked 2026-12-22: AquaCrop 7.3 is available as standard GUI, standalone builds for Windows/Linux/macOS, and Python source. It simulates crop yield response to water. Source: https://www.fao.org/aquacrop/software/en/",
+    "levels": [
+      "Intermediate"
+    ]
+  },
+  {
+    "id": "PSC-089",
+    "category": "Agricultural Science & Precision Farming",
+    "name": "DSSAT",
+    "description": "Crop-system simulation suite for modelling growth, development and yield across more than 45 crops using soil, weather, genetics and management data.",
+    "url": "https://dssat.net/",
+    "access": "Free of charge; download requires registration/request through the DSSAT Foundation. Check the current terms accompanying the requested release before redistribution or commercial use.",
+    "level": "Advanced",
+    "platform": "Windows; check official release notes for current platform requirements",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official DSSAT site checked 2026-12-22: version 4.8.6 was released 1 July 2026; the Foundation describes models for over 45 crops and provides access free of charge through its request process. Source: https://dssat.net/",
+    "levels": [
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-090",
+    "category": "Agricultural Science & Precision Farming",
+    "name": "APSIM Next Generation",
+    "description": "Agricultural systems simulator for exploring interactions among crops, soil, climate, animals and farm management.",
+    "url": "https://www.apsim.info/",
+    "access": "Free general-use licence for education and public-good research; commercial or revenue-generating use requires a paid special-use licence. General-use licence is time-limited and requires registration; improvements must be returned under its terms.",
+    "level": "Advanced",
+    "platform": "Windows/macOS/Debian-based Linux",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official APSIM registration and licence pages checked 2026-12-22: general-use access is free for education, personal learning and public-good research, while consulting, commercial research and revenue-generating activity require a fee-based special-use licence. Source: https://registration.apsim.info/ and https://www.apsim.info/download-apsim/general-use-licence-summary/",
+    "levels": [
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-091",
+    "category": "Agricultural Science & Precision Farming",
+    "name": "CROPWAT",
+    "description": "FAO decision-support software for calculating crop water and irrigation requirements, soil-water balances and irrigation schedules.",
+    "url": "https://www.fao.org/land-water/resources/tools/software/cropwat/en",
+    "access": "Free FAO-provided download; a separate open-source licence is not stated on the official software page. Confirm current terms before redistribution.",
+    "level": "Intermediate",
+    "platform": "Windows desktop; official page describes CROPWAT 8.0 and legacy Windows compatibility",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official FAO page checked 2026-12-22: CROPWAT 8.0 calculates crop and irrigation water requirements from soil, climate and crop data and develops irrigation schedules. The official page describes legacy Windows compatibility, so users should check compatibility before installation. Source: https://www.fao.org/land-water/resources/tools/software/cropwat/en",
+    "levels": [
+      "Intermediate"
+    ]
+  },
+  {
+    "id": "PSC-092",
+    "category": "Agricultural Science & Precision Farming",
+    "name": "SWAT+",
+    "description": "Open-source watershed model for simulating water quantity and quality and assessing land use, management, soil and climate effects on water resources.",
+    "url": "https://swatplus.com/",
+    "access": "Free and open source; GNU Lesser General Public License 2.1 (LGPL-2.1).",
+    "level": "Advanced",
+    "platform": "Windows/Linux/macOS; prebuilt executables available for supported platforms",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official SWAT+ documentation checked 2026-12-22: SWAT+ is an open-source watershed model; its source is licensed under LGPL-2.1 and prebuilt executables are provided for Windows, Linux and macOS. Sources: https://swatplus.com/t3m4Docs/introduction/citing-and-license/ and https://swatplus.com/t3m4Docs/getting-started/install/",
+    "levels": [
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-093",
+    "category": "Agricultural Science & Precision Farming",
+    "name": "Google Earth Engine",
+    "description": "Cloud-based geospatial analysis platform for processing satellite imagery and large environmental datasets for crop, vegetation and land-use monitoring.",
+    "url": "https://earthengine.google.com/",
+    "access": "Free for eligible noncommercial research and education under Google's terms and usage quotas; commercial and operational use is paid. Requires a registered Google Cloud project.",
+    "level": "Intermediate–Advanced",
+    "platform": "Web Code Editor; JavaScript and Python APIs",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Google's official access and noncommercial-tier documentation checked 2026-12-22: Earth Engine requires a registered Cloud project. Qualifying noncommercial projects have tiered monthly free compute quotas; commercial and government operational use is charged. Sources: https://developers.google.com/earth-engine/guides/noncommercial_tiers and https://earthengine.google.com/noncommercial/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-094",
+    "category": "Agricultural Science & Precision Farming",
+    "name": "ESA SNAP",
+    "description": "Satellite imagery processing platform for analysing Earth-observation data, including Sentinel imagery, spectral indices, classification and geospatial workflows.",
+    "url": "https://step.esa.int/main/download/snap-download/",
+    "access": "Free and open source; GNU General Public License version 3 (GPL-3.0).",
+    "level": "Intermediate–Advanced",
+    "platform": "Windows/macOS/Linux",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official ESA STEP download and developer pages checked 2026-12-22: SNAP version 14.0.0 was listed as current (18 August 2026); Sentinel Toolboxes and source code are distributed under GNU GPL. Sources: https://step.esa.int/main/download/snap-download/ and https://step.esa.int/main/community/developers/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-095",
+    "category": "Agricultural Science & Precision Farming",
+    "name": "WebODM",
+    "description": "Drone-imagery processing platform that generates georeferenced orthomosaics, elevation models, point clouds and 3D outputs for field mapping.",
+    "url": "https://webodm.org/",
+    "access": "Free and open source; GNU Affero General Public License version 3 (AGPL-3.0). Official installers are available free; check hardware requirements.",
+    "level": "Intermediate–Advanced",
+    "platform": "Windows/macOS/Linux; installation and processing hardware requirements apply",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official WebODM repository and documentation checked 2026-12-22: WebODM processes aerial imagery into georeferenced maps, point clouds and elevation models; the project is licensed under AGPL-3.0. Source: https://github.com/WebODM/WebODM and https://docs.webodm.org/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-096",
+    "category": "Agricultural Science & Precision Farming",
+    "name": "NASA POWER",
+    "description": "Open data service providing satellite-derived meteorological and solar-energy datasets, including agroclimatology parameters for agricultural analysis and crop-model inputs.",
+    "url": "https://power.larc.nasa.gov/",
+    "access": "Free public data and APIs; cite NASA POWER and review dataset-specific attribution and use notes.",
+    "level": "Beginner–Advanced",
+    "platform": "Web Data Access Viewer; REST APIs; Python and other programming environments",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official NASA POWER documentation checked 2026-12-22: the project serves meteorological and solar data for energy, agriculture and infrastructure through APIs and data viewers, including agriculture-specific formats. Sources: https://power.larc.nasa.gov/docs/services/api/ and https://data.nasa.gov/dataset/prediction-of-worldwide-energy-resources-power",
+    "levels": [
+      "Beginner",
+      "Advanced"
+    ]
   }
 ]
