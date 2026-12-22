@@ -725,11 +725,11 @@
     "name": "Qucs-S",
     "description": "Graphical circuit-design and simulation environment that connects schematic capture and result visualisation to SPICE-compatible simulation engines such as ngspice and Xyce.",
     "url": "https://ra3xdh.github.io/",
-    "access": "Free and open source; verify current project licence and bundled component terms",
+    "access": "Free and open source; GPL 2 or later (verify any bundled components)",
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official project documentation identifies Qucs-S as a GUI for multiple simulation kernels. Install and configure a compatible backend separately where required; verify the current release, backend compatibility and licence."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Qucs-S official project site checked 2026-12-22: current stable release 26.2.0 is listed, with Windows, Linux and macOS installation routes. Fedora's package metadata identifies GPL-2.0-or-later; bundled simulation engines retain their own licences. Sources: https://ra3xdh.github.io/ and https://packages.fedoraproject.org/pkgs/qucs-s/qucs-s/"
   },
   {
     "id": "PSC-062",
@@ -761,11 +761,11 @@
     "name": "PyVISA",
     "description": "Python package for controlling laboratory instruments through VISA interfaces including GPIB, serial, USB and Ethernet, enabling scripted measurements and automated test sequences.",
     "url": "https://pyvisa.readthedocs.io/",
-    "access": "Open source; MIT licence; VISA backend may have separate vendor terms",
+    "access": "Open source; MIT licence; VISA backend and instrument drivers may have separate vendor terms",
     "level": "Intermediate–Advanced",
     "platform": "Python; Windows/Linux/macOS",
-    "status": "Pre-publication review required",
-    "verification": "Official documentation describes instrument control across common interfaces. PyVISA may require a vendor VISA implementation or PyVISA-py backend; check device commands, backend compatibility and the backend's own licence."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "PyVISA package metadata and project licence checked 2026-12-22: PyVISA is MIT-licensed and supports instrument control through GPIB, RS-232, USB and Ethernet interfaces. Vendor VISA implementations/backends have separate terms. Source: https://pypi.org/project/PyVISA/"
   },
   {
     "id": "PSC-065",
@@ -785,11 +785,11 @@
     "name": "NI LabVIEW",
     "description": "Graphical system-design and programming environment for laboratory data acquisition, instrument control, test automation, signal processing and measurement-system development.",
     "url": "https://www.ni.com/en/support/downloads/software-products/download.labview.html",
-    "access": "Commercial proprietary software; trial and edition-specific terms apply",
+    "access": "Commercial proprietary software; free Community Edition is limited to non-commercial use; paid editions and trials available",
     "level": "Intermediate–Advanced",
-    "platform": "Windows (current release support varies by edition)",
-    "status": "Pre-publication review required",
-    "verification": "NI's official download page describes LabVIEW's measurement, hardware-connectivity and test-development capabilities. Verify current subscription, academic-use, operating-system and deployment terms; do not assume Community Edition permits university teaching or research."
+    "platform": "Windows; macOS/Linux availability and feature support depend on edition and release",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official NI licensing and edition pages checked 2026-12-22: commercial use requires a paid licence; the Community Edition is free only for personal, non-commercial, non-industrial use. macOS and Linux availability varies by release and edition. Source: https://www.ni.com/en-in/shop/labview/select-edition.html"
   },
   {
     "id": "PSC-067",
@@ -797,11 +797,11 @@
     "name": "Arduino IDE",
     "description": "Development environment for writing, compiling and uploading embedded programs to supported Arduino boards; useful for sensor interfacing, instrumentation prototypes and data-logging projects.",
     "url": "https://www.arduino.cc/en/software",
-    "access": "Free software; IDE 2 source code is open source; board and library terms vary",
+    "access": "Free software; Arduino IDE 2 is open source; board packages and libraries have separate terms",
     "level": "Beginner–Intermediate",
-    "platform": "Windows/Linux/macOS; board and driver support varies",
-    "status": "Pre-publication review required",
-    "verification": "Arduino's official software page lists current IDE releases and source availability. Check the IDE version, board package, USB driver, library licences and hardware-specific documentation."
+    "platform": "Windows 10+, macOS 10.15+, Linux 64-bit; board and driver support varies",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Arduino documentation checked 2026-12-22: Arduino IDE 2 is open source and the current installation guide specifies Windows 10+, macOS 10.15+ and 64-bit Linux. Board packages and libraries may carry separate terms. Source: https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing"
   },
   {
     "id": "PSC-068",
@@ -809,11 +809,11 @@
     "name": "PlatformIO",
     "description": "Cross-platform embedded-development ecosystem with build automation, board and library management, debugging, static analysis and unit-testing workflows.",
     "url": "https://docs.platformio.org/",
-    "access": "Open source; Apache License 2.0 for PlatformIO Core; extension and ecosystem terms may vary",
+    "access": "Open source; Apache License 2.0 for PlatformIO Core",
     "level": "Intermediate–Advanced",
-    "platform": "Windows/Linux/macOS; commonly integrated with VS Code",
-    "status": "Pre-publication review required",
-    "verification": "Official documentation identifies PlatformIO Core and its cross-platform embedded toolchain. Check the selected platform, framework, board support, extension requirements and component licences."
+    "platform": "Windows/macOS/Linux/FreeBSD; IDE integration depends on editor",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official PlatformIO Core documentation and repository checked 2026-12-22: PlatformIO Core is Apache 2.0 licensed and runs on Windows, macOS, Linux and FreeBSD. The VS Code extension is one of several front ends. Source: https://github.com/platformio/platformio-core"
   },
   {
     "id": "PSC-069",
@@ -836,8 +836,8 @@
     "access": "Free and open source; MIT licence",
     "level": "Intermediate–Advanced",
     "platform": "Python; cross-platform subject to instrument drivers",
-    "status": "Pre-publication review required",
-    "verification": "Official PyMeasure documentation and licence information identify the framework and MIT terms. Confirm current maintenance status, supported instrument drivers, communication backend and hardware-specific commands."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "PyMeasure package page checked 2026-12-22: PyMeasure provides instrument classes and experiment-procedure tools for measurement automation; the project is actively developed and package metadata identifies the MIT licence. Source: https://pypi.org/project/PyMeasure/"
   },
   {
     "id": "PSC-071",
