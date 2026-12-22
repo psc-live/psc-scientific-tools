@@ -377,11 +377,11 @@
     "name": "Zotero",
     "description": "Reference management",
     "url": "https://www.zotero.org/",
-    "access": "Free software; optional paid cloud storage",
+    "access": "Free and open source; Zotero source code is primarily AGPL v3; optional paid cloud storage",
     "level": "Beginner",
-    "platform": "Windows/macOS/Linux/Web",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "platform": "Windows/macOS/Linux/iOS/Android/Web",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Zotero pages checked 2026-12-22: Zotero is a free, open-source research tool; its source code is primarily AGPL v3. Desktop/mobile clients are available, while cloud file storage has a free tier and paid plans. Source: https://www.zotero.org/about"
   },
   {
     "id": "PSC-033",
@@ -389,11 +389,11 @@
     "name": "JabRef",
     "description": "BibTeX/BibLaTeX reference management",
     "url": "https://www.jabref.org/",
-    "access": "Free and open source",
+    "access": "Free and open source; MIT licence",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official JabRef website and project repository checked 2026-12-22: JabRef is a free, open-source, cross-platform BibTeX/BibLaTeX reference manager; the project repository identifies the MIT licence. Source: https://jabref.org/"
   },
   {
     "id": "PSC-034",
@@ -401,11 +401,11 @@
     "name": "Overleaf",
     "description": "Collaborative LaTeX writing",
     "url": "https://www.overleaf.com/",
-    "access": "Freemium proprietary service",
+    "access": "Freemium proprietary web service; free plan available, paid plans add collaboration and other features",
     "level": "Both",
     "platform": "Web",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Overleaf plans page checked 2026-12-22: a free plan is available with one collaborator per project; paid plans provide expanded collaboration and other capabilities. Source: https://www.overleaf.com/user/subscription/plans"
   },
   {
     "id": "PSC-035",
@@ -437,11 +437,11 @@
     "name": "Materials Project",
     "description": "Materials properties database",
     "url": "https://materialsproject.org/",
-    "access": "Free access; API/data terms and citation requirements apply",
+    "access": "Free web access; API requires account/API key; usage limits and attribution/citation expectations apply",
     "level": "Advanced",
     "platform": "Web/API",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Materials Project API documentation checked 2026-12-22: API access requires users to register and generate an API key; automated bulk collection is subject to usage restrictions. Source: https://github.com/materialsproject/docs/blob/master/docs/open-apis/the-materials-api.md"
   },
   {
     "id": "PSC-038",
@@ -471,13 +471,13 @@
     "id": "PSC-040",
     "category": "Scientific Databases & Repositories",
     "name": "NASA Open Data",
-    "description": "NASA datasets",
+    "description": "NASA catalogue of public datasets and links to data hosted across NASA archives",
     "url": "https://data.nasa.gov/",
     "access": "Generally open; individual dataset terms apply",
     "level": "All",
     "platform": "Web/API",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official NASA Open Data Portal about page checked 2026-12-22: data.nasa.gov is primarily a public metadata catalogue; many dataset records link to the actual data hosted in other NASA archives. Dataset-level terms may differ. Source: https://data.nasa.gov/about"
   },
   {
     "id": "PSC-041",
