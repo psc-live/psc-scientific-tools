@@ -29,11 +29,11 @@
     "name": "Falstad Circuit Simulator",
     "description": "Interactive circuit simulation",
     "url": "https://www.falstad.com/circuit/",
-    "access": "Free web tool; terms to review",
+    "access": "Free browser-based circuit simulator; CircuitJS1 source code is GNU GPL version 2 or later",
     "level": "Beginner–Intermediate",
     "platform": "Web",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Falstad CircuitJS1 page and linked project source checked 2026-12-22: the browser simulator provides interactive circuit editing and simulation; the CircuitJS1 source repository identifies GPL v2 or later. Source: https://www.falstad.com/circuit/"
   },
   {
     "id": "PSC-004",
@@ -189,7 +189,7 @@
     "level": "Advanced",
     "platform": "Primarily Linux",
     "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "verification": "The official project address is still listed as http://www.xcrysden.org/, but it could not be reliably opened during this audit. Secondary academic software catalogues identify GPL v2 or later and report cross-platform binaries; confirm the official download and current maintenance status before promoting this entry."
   },
   {
     "id": "PSC-017",
@@ -716,8 +716,8 @@
     "access": "Free and open source; GPL and LGPL components",
     "level": "Advanced",
     "platform": "Windows/Linux; macOS build availability should be checked",
-    "status": "Pre-publication review required",
-    "verification": "Official project repository and research-computing documentation identified. Elmer components use different GPL/LGPL terms; verify the exact component, release and installation package."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Elmer official source repository and CSC technical documentation checked 2026-12-22: Elmer is an open-source multiphysics finite-element suite; code components use GPL and LGPL terms. Current project releases include 26.2.1 (April 2026), with Windows and Linux binaries and source-build routes for additional platforms. Sources: https://github.com/ElmerCSC/elmerfem and https://docs.csc.fi/apps/elmer/"
   },
   {
     "id": "PSC-061",
@@ -939,13 +939,13 @@
     "id": "PSC-079",
     "category": "Physics & Simulation",
     "name": "Weather Research and Forecasting (WRF) Model",
-    "description": "Numerical weather-prediction and atmospheric research model used for mesoscale meteorology, regional simulations and climate-related process studies.",
+    "description": "Community mesoscale atmospheric model for numerical weather prediction and research",
     "url": "https://www.mmm.ucar.edu/models/wrf",
     "access": "Free research software; licence and distribution terms to review",
     "level": "Advanced",
-    "platform": "Linux/HPC; compiler and library dependent",
+    "platform": "Linux/HPC; compiler, MPI, libraries and data requirements depend on build",
     "status": "Pre-publication review required",
-    "verification": "NCAR's official WRF resources provide model documentation and downloads. Check current release, build dependencies, data requirements, computational resources and licence."
+    "verification": "Official NSF NCAR/MMM pages identify WRF 4.8.0 as the current version and describe the source as free and open source. The exact software licence and full platform/build requirements still need confirmation before this entry can be marked fully reviewed."
   },
   {
     "id": "PSC-080",
