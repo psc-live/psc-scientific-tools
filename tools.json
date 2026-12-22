@@ -245,11 +245,11 @@
     "name": "ngspice",
     "description": "SPICE circuit simulation",
     "url": "https://ngspice.sourceforge.io/",
-    "access": "Free/open source; verify licence details",
+    "access": "Free and open source; Modified BSD licence for core source; some components use LGPL or other terms",
     "level": "Advanced",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official ngspice manual checked 2026-12-22: ngspice core source uses a modified BSD licence; Tclspice and numparam use LGPL v2, while XSPICE is public domain. Source: https://ngspice.sourceforge.io/docs/ngspice-manual.pdf"
   },
   {
     "id": "PSC-022",
@@ -269,11 +269,11 @@
     "name": "R",
     "description": "Statistical computing",
     "url": "https://www.r-project.org/",
-    "access": "Free and open source; GPL",
+    "access": "Free and open source; GNU GPL version 2 or 3",
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official R FAQ and CRAN pages checked 2026-12-22: R is distributed under GNU GPL v2 or v3 and is available for Windows, macOS and Linux. Source: https://cran.r-project.org/doc/FAQ/r-patched/R-FAQ.html"
   },
   {
     "id": "PSC-024",
@@ -281,11 +281,11 @@
     "name": "Fiji",
     "description": "Scientific image analysis",
     "url": "https://fiji.sc/",
-    "access": "Free and open source; component licences vary",
+    "access": "Free and open source; Fiji distribution uses GNU GPL; ImageJ2 core and plugins may have separate licences",
     "level": "Intermediate",
-    "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "platform": "Windows 10+/macOS 11+/Linux; supported architectures and Java requirements vary",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Fiji/ImageJ project pages checked 2026-12-22: Fiji is a bundled scientific image-processing distribution under GNU GPL; ImageJ2 core uses BSD 2-Clause and plugins/components may have separate licences. Current downloads cover Windows, macOS and Linux. Source: https://imagej.net/software/fiji/"
   },
   {
     "id": "PSC-025",
@@ -363,13 +363,13 @@
     "id": "PSC-031",
     "category": "Astronomy & Space Science",
     "name": "NASA Eyes",
-    "description": "NASA mission visualization",
-    "url": "https://eyes.nasa.gov/",
-    "access": "Free web experience; NASA asset terms apply",
+    "description": "Browser-based 3D visualization of NASA missions and scientific data",
+    "url": "https://science.nasa.gov/eyes/",
+    "access": "Free NASA web experience; individual NASA data and media reuse terms apply",
     "level": "Beginner",
-    "platform": "Web",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "platform": "Web; modern browser on desktop, tablet or mobile",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Current NASA Science Eyes page and FAQ checked 2026-12-22: NASA's Eyes is now a browser-based suite of 3D visualizations using NASA data and imagery, accessible on modern browser-enabled devices. Older downloadable versions are no longer supported. Source: https://science.nasa.gov/eyes/"
   },
   {
     "id": "PSC-032",
@@ -425,11 +425,11 @@
     "name": "ORCID",
     "description": "Researcher identifiers",
     "url": "https://orcid.org/",
-    "access": "Free registration; service terms apply",
+    "access": "Free ORCID iD registration and registry use; privacy policy and Terms of Use apply",
     "level": "All",
     "platform": "Web",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official ORCID support page checked 2026-12-22: registration, record maintenance, sharing and registry search are free; users agree to ORCID's privacy policy and Terms of Use. Source: https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it"
   },
   {
     "id": "PSC-037",
