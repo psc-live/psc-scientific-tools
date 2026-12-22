@@ -9,7 +9,10 @@
     "level": "Beginner",
     "platform": "Web/apps",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official PhET licensing page checked 2026-12-22: regular HTML simulation files use CC BY-NC 4.0. The licence excludes commercial use without separate permission. Source: https://phet.colorado.edu/en/licensing"
+    "verification": "Official PhET licensing page checked 2026-12-22: regular HTML simulation files use CC BY-NC 4.0. The licence excludes commercial use without separate permission. Source: https://phet.colorado.edu/en/licensing",
+    "levels": [
+      "Beginner"
+    ]
   },
   {
     "id": "PSC-002",
@@ -21,7 +24,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Tracker website checked 2026-12-22: Tracker is a free video-analysis and modelling tool for physics education, with installers for Windows, macOS and Linux; the project identifies GPL v3 as its licence. Source: https://opensourcephysics.github.io/tracker-website/"
+    "verification": "Official Tracker website checked 2026-12-22: Tracker is a free video-analysis and modelling tool for physics education, with installers for Windows, macOS and Linux; the project identifies GPL v3 as its licence. Source: https://opensourcephysics.github.io/tracker-website/",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-003",
@@ -33,7 +39,11 @@
     "level": "Beginner–Intermediate",
     "platform": "Web",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Falstad CircuitJS1 page and linked project source checked 2026-12-22: the browser simulator provides interactive circuit editing and simulation; the CircuitJS1 source repository identifies GPL v2 or later. Source: https://www.falstad.com/circuit/"
+    "verification": "Official Falstad CircuitJS1 page and linked project source checked 2026-12-22: the browser simulator provides interactive circuit editing and simulation; the CircuitJS1 source repository identifies GPL v2 or later. Source: https://www.falstad.com/circuit/",
+    "levels": [
+      "Beginner",
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-004",
@@ -45,7 +55,11 @@
     "level": "Beginner–Intermediate",
     "platform": "Web/apps",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official GeoGebra licensing page checked 2026-12-22: apps and materials are free for non-commercial use; commercial use requires a separate licence. GeoGebra source code is EUPL 1.2, while installers, web services and content have separate terms. Source: https://www.geogebra.org/license"
+    "verification": "Official GeoGebra licensing page checked 2026-12-22: apps and materials are free for non-commercial use; commercial use requires a separate licence. GeoGebra source code is EUPL 1.2, while installers, web services and content have separate terms. Source: https://www.geogebra.org/license",
+    "levels": [
+      "Beginner",
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-005",
@@ -57,7 +71,10 @@
     "level": "Beginner",
     "platform": "Windows/macOS/iPadOS",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Algodoo download and licence pages checked 2026-12-22: free Mac and PC downloads are available, while the iPad version is offered through the App Store; Algodoo remains proprietary software. Source: https://www.algodoo.com/license-agreement/"
+    "verification": "Official Algodoo download and licence pages checked 2026-12-22: free Mac and PC downloads are available, while the iPad version is offered through the App Store; Algodoo remains proprietary software. Source: https://www.algodoo.com/license-agreement/",
+    "levels": [
+      "Beginner"
+    ]
   },
   {
     "id": "PSC-006",
@@ -66,10 +83,15 @@
     "description": "Scientific programming",
     "url": "https://www.python.org/",
     "access": "Open source; Python Software Foundation License Version 2 (with some separately licensed components)",
-    "level": "Both",
+    "level": "All levels",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Python Software Foundation and CPython licensing documentation checked 2026-12-22: Python software and documentation are licensed under PSF License Version 2; incorporated third-party components may carry separate licences. Source: https://github.com/python/cpython/blob/main/Doc/license.rst"
+    "verification": "Python Software Foundation and CPython licensing documentation checked 2026-12-22: Python software and documentation are licensed under PSF License Version 2; incorporated third-party components may carry separate licences. Source: https://github.com/python/cpython/blob/main/Doc/license.rst",
+    "levels": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-007",
@@ -78,10 +100,15 @@
     "description": "Interactive computational notebooks",
     "url": "https://jupyter.org/",
     "access": "Free software and open standards; JupyterLab is an open-source Jupyter project",
-    "level": "Both",
+    "level": "All levels",
     "platform": "Web/local",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Project Jupyter site checked 2026-12-22: JupyterLab is the current web-based interactive development environment for notebooks, code and data. Project Jupyter describes its ecosystem as free software and open standards. Source: https://jupyter.org/"
+    "verification": "Official Project Jupyter site checked 2026-12-22: JupyterLab is the current web-based interactive development environment for notebooks, code and data. Project Jupyter describes its ecosystem as free software and open standards. Source: https://jupyter.org/",
+    "levels": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-008",
@@ -93,7 +120,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official GNU Octave project site checked 2026-12-22: Octave is free software under the GNU GPL and supports GNU/Linux, macOS, BSD and Microsoft Windows. Source: https://gnu-octave.github.io/"
+    "verification": "Official GNU Octave project site checked 2026-12-22: Octave is free software under the GNU GPL and supports GNU/Linux, macOS, BSD and Microsoft Windows. Source: https://gnu-octave.github.io/",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-009",
@@ -105,7 +135,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Scilab licensing page checked 2026-12-22: Scilab is distributed under the GNU GPL v2.0. Source: https://www.scilab.org/about/scilab-open-source-software"
+    "verification": "Official Scilab licensing page checked 2026-12-22: Scilab is distributed under the GNU GPL v2.0. Source: https://www.scilab.org/about/scilab-open-source-software",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-010",
@@ -117,7 +150,10 @@
     "level": "Advanced",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Julia website checked 2026-12-22: Julia is an open-source project made available under the MIT licence and supports multiple platforms. Source: https://julialang.org/"
+    "verification": "Official Julia website checked 2026-12-22: Julia is an open-source project made available under the MIT licence and supports multiple platforms. Source: https://julialang.org/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-011",
@@ -129,7 +165,10 @@
     "level": "Advanced",
     "platform": "Cross-platform distributions",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "SageMath's official project package information checked 2026-12-22 identifies Sage as open-source mathematical software under GNU GPL v2 or later. Source: https://pypi.org/project/sagemath/"
+    "verification": "SageMath's official project package information checked 2026-12-22 identifies Sage as open-source mathematical software under GNU GPL v2 or later. Source: https://pypi.org/project/sagemath/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-012",
@@ -141,7 +180,10 @@
     "level": "Advanced",
     "platform": "Cross-platform builds",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Quantum ESPRESSO project domain checked 2026-12-22. The project is the authoritative source for the software and its documentation; confirm the exact licence text for the release and any bundled components before redistribution. Source: https://www.quantum-espresso.org/"
+    "verification": "Official Quantum ESPRESSO project domain checked 2026-12-22. The project is the authoritative source for the software and its documentation; confirm the exact licence text for the release and any bundled components before redistribution. Source: https://www.quantum-espresso.org/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-013",
@@ -153,7 +195,10 @@
     "level": "Advanced",
     "platform": "Cross-platform packages",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "ABINIT project repository metadata checked 2026-12-22 identifies the software licence as GPL-3.0; the official project site describes its current materials-science simulation capabilities and release. Source: https://www.abinit.org/"
+    "verification": "ABINIT project repository metadata checked 2026-12-22 identifies the software licence as GPL-3.0; the official project site describes its current materials-science simulation capabilities and release. Source: https://www.abinit.org/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-014",
@@ -165,7 +210,10 @@
     "level": "Advanced",
     "platform": "Python environments",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "GPAW official documentation checked 2026-12-22: GPAW is a Python-based density-functional-theory code using the projector-augmented-wave method; current documentation reports release 26.11.0 (30 November 2026). GPL v3+ is confirmed by the project's published software metadata. Source: https://gpaw.readthedocs.io/"
+    "verification": "GPAW official documentation checked 2026-12-22: GPAW is a Python-based density-functional-theory code using the projector-augmented-wave method; current documentation reports release 26.11.0 (30 November 2026). GPL v3+ is confirmed by the project's published software metadata. Source: https://gpaw.readthedocs.io/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-015",
@@ -177,7 +225,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official VESTA page checked 2026-12-22: VESTA is a 3D visualization program for crystal structures and volumetric data, runs on Windows, macOS and Linux, and is provided free of charge to non-commercial users. Source: https://jp-minerals.org/vesta/en/"
+    "verification": "Official VESTA page checked 2026-12-22: VESTA is a 3D visualization program for crystal structures and volumetric data, runs on Windows, macOS and Linux, and is provided free of charge to non-commercial users. Source: https://jp-minerals.org/vesta/en/",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-016",
@@ -189,7 +240,10 @@
     "level": "Advanced",
     "platform": "GNU/Linux; macOS with X11; Windows through Cygwin or WSL",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official XCrySDen homepage checked 2026-12-22: the project describes interactive visualisation of crystalline and molecular structures, isosurfaces and contours; it lists version 1.6.2, released 28 October 2019, and documents GNU/Linux support plus macOS (X11) and Windows (Cygwin or WSL) ports. The official terms state that XCrySDen is released under the GNU General Public License. The displayed latest release date is old, so users should check the official download page and platform-specific instructions before installation. Cite the XCrySDen paper when publishing graphics. Sources: https://www.xcrysden.org/ and https://www.xcrysden.org/Download.html"
+    "verification": "Official XCrySDen homepage checked 2026-12-22: the project describes interactive visualisation of crystalline and molecular structures, isosurfaces and contours; it lists version 1.6.2, released 28 October 2019, and documents GNU/Linux support plus macOS (X11) and Windows (Cygwin or WSL) ports. The official terms state that XCrySDen is released under the GNU General Public License. The displayed latest release date is old, so users should check the official download page and platform-specific instructions before installation. Cite the XCrySDen paper when publishing graphics. Sources: https://www.xcrysden.org/ and https://www.xcrysden.org/Download.html",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-017",
@@ -201,7 +255,11 @@
     "level": "Beginner–Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Avogadro project site checked 2026-12-22: source code and documentation are available under the permissive BSD 3-Clause licence; the project supports Windows, Linux and macOS. Source: https://avogadro.cc/"
+    "verification": "Official Avogadro project site checked 2026-12-22: source code and documentation are available under the permissive BSD 3-Clause licence; the project supports Windows, Linux and macOS. Source: https://avogadro.cc/",
+    "levels": [
+      "Beginner",
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-018",
@@ -213,7 +271,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Open Babel project documentation and release metadata checked 2026-12-22: Open Babel is a chemical-data toolbox for searching, converting and analysing molecular formats; the project is distributed under GNU GPL v2. Source: https://openbabel.org/"
+    "verification": "Open Babel project documentation and release metadata checked 2026-12-22: Open Babel is a chemical-data toolbox for searching, converting and analysing molecular formats; the project is distributed under GNU GPL v2. Source: https://openbabel.org/",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-019",
@@ -225,7 +286,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official KiCad licensing page checked 2026-12-22: most program source is GPL v3 or later; documentation and libraries have separate licence terms, including CC-BY-SA 4.0 for libraries. Source: https://www.kicad.org/about/licenses/"
+    "verification": "Official KiCad licensing page checked 2026-12-22: most program source is GPL v3 or later; documentation and libraries have separate licence terms, including CC-BY-SA 4.0 for libraries. Source: https://www.kicad.org/about/licenses/",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-020",
@@ -237,7 +301,10 @@
     "level": "Intermediate",
     "platform": "Windows 10/11 x64 and macOS; Windows ARM64 availability varies by release",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Analog Devices' official LTspice site and software licence checked 2026-12-22: LTspice is free to use for circuit simulation but remains proprietary; the licence restricts redistribution and modification. Current site lists Windows 10/11 x64 and macOS builds. Source: https://ltspice.analog.com/"
+    "verification": "Analog Devices' official LTspice site and software licence checked 2026-12-22: LTspice is free to use for circuit simulation but remains proprietary; the licence restricts redistribution and modification. Current site lists Windows 10/11 x64 and macOS builds. Source: https://ltspice.analog.com/",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-021",
@@ -249,7 +316,10 @@
     "level": "Advanced",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official ngspice manual checked 2026-12-22: ngspice core source uses a modified BSD licence; Tclspice and numparam use LGPL v2, while XSPICE is public domain. Source: https://ngspice.sourceforge.io/docs/ngspice-manual.pdf"
+    "verification": "Official ngspice manual checked 2026-12-22: ngspice core source uses a modified BSD licence; Tclspice and numparam use LGPL v2, while XSPICE is public domain. Source: https://ngspice.sourceforge.io/docs/ngspice-manual.pdf",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-022",
@@ -261,7 +331,11 @@
     "level": "Beginner–Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Fritzing FAQ checked 2026-12-22: source code is GNU GPL v3; documentation and breadboard-view graphics are under Creative Commons Attribution-ShareAlike. Confirm download/payment terms separately. Source: https://fritzing.org/faq/"
+    "verification": "Official Fritzing FAQ checked 2026-12-22: source code is GNU GPL v3; documentation and breadboard-view graphics are under Creative Commons Attribution-ShareAlike. Confirm download/payment terms separately. Source: https://fritzing.org/faq/",
+    "levels": [
+      "Beginner",
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-023",
@@ -273,7 +347,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official R FAQ and CRAN pages checked 2026-12-22: R is distributed under GNU GPL v2 or v3 and is available for Windows, macOS and Linux. Source: https://cran.r-project.org/doc/FAQ/r-patched/R-FAQ.html"
+    "verification": "Official R FAQ and CRAN pages checked 2026-12-22: R is distributed under GNU GPL v2 or v3 and is available for Windows, macOS and Linux. Source: https://cran.r-project.org/doc/FAQ/r-patched/R-FAQ.html",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-024",
@@ -285,7 +363,10 @@
     "level": "Intermediate",
     "platform": "Windows 10+/macOS 11+/Linux; supported architectures and Java requirements vary",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Fiji/ImageJ project pages checked 2026-12-22: Fiji is a bundled scientific image-processing distribution under GNU GPL; ImageJ2 core uses BSD 2-Clause and plugins/components may have separate licences. Current downloads cover Windows, macOS and Linux. Source: https://imagej.net/software/fiji/"
+    "verification": "Official Fiji/ImageJ project pages checked 2026-12-22: Fiji is a bundled scientific image-processing distribution under GNU GPL; ImageJ2 core uses BSD 2-Clause and plugins/components may have separate licences. Current downloads cover Windows, macOS and Linux. Source: https://imagej.net/software/fiji/",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-025",
@@ -297,7 +378,10 @@
     "level": "Advanced",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official ParaView licensing page checked 2026-12-22: ParaView uses the BSD 3-Clause licence and notes that some third-party components have additional licences. Source: https://www.paraview.org/license/"
+    "verification": "Official ParaView licensing page checked 2026-12-22: ParaView uses the BSD 3-Clause licence and notes that some third-party components have additional licences. Source: https://www.paraview.org/license/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-026",
@@ -309,7 +393,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official gnuplot FAQ checked 2026-12-22: gnuplot is freely distributable under its own copyright/licence terms, not the GNU GPL. Modified-source redistribution is restricted; some source files are dual-licensed. Windows, Linux and macOS are supported. Source: https://gnuplot.info/FAQ.pdf"
+    "verification": "Official gnuplot FAQ checked 2026-12-22: gnuplot is freely distributable under its own copyright/licence terms, not the GNU GPL. Modified-source redistribution is restricted; some source files are dual-licensed. Windows, Linux and macOS are supported. Source: https://gnuplot.info/FAQ.pdf",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-027",
@@ -321,7 +408,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Veusz project's official source repository checked 2026-12-22: the scientific plotting application is licensed under GPL version 2 or later. Source: https://github.com/veusz/veusz"
+    "verification": "Veusz project's official source repository checked 2026-12-22: the scientific plotting application is licensed under GPL version 2 or later. Source: https://github.com/veusz/veusz",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-028",
@@ -333,7 +423,10 @@
     "level": "Beginner",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Stellarium project's official repository and FAQ checked 2026-12-22: Stellarium is free, open-source planetarium software distributed under the GNU GPL. Source: https://github.com/Stellarium/stellarium"
+    "verification": "Stellarium project's official repository and FAQ checked 2026-12-22: Stellarium is free, open-source planetarium software distributed under the GNU GPL. Source: https://github.com/Stellarium/stellarium",
+    "levels": [
+      "Beginner"
+    ]
   },
   {
     "id": "PSC-029",
@@ -345,7 +438,11 @@
     "level": "Beginner–Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Celestia project's official repository checked 2026-12-22: the software is distributed under GNU GPL version 2 or, at the user's option, any later version. The project identifies celestiaproject.space as its website. Source: https://github.com/CelestiaProject/Celestia"
+    "verification": "Celestia project's official repository checked 2026-12-22: the software is distributed under GNU GPL version 2 or, at the user's option, any later version. The project identifies celestiaproject.space as its website. Source: https://github.com/CelestiaProject/Celestia",
+    "levels": [
+      "Beginner",
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-030",
@@ -357,7 +454,10 @@
     "level": "Advanced",
     "platform": "Python/cross-platform",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Astropy project page checked 2026-12-22: the Astropy core package is licensed under a three-clause BSD licence. Affiliated packages may be separately maintained and licensed. Source: https://www.astropy.org/about"
+    "verification": "Official Astropy project page checked 2026-12-22: the Astropy core package is licensed under a three-clause BSD licence. Affiliated packages may be separately maintained and licensed. Source: https://www.astropy.org/about",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-031",
@@ -369,7 +469,10 @@
     "level": "Beginner",
     "platform": "Web; modern browser on desktop, tablet or mobile",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Current NASA Science Eyes page and FAQ checked 2026-12-22: NASA's Eyes is now a browser-based suite of 3D visualizations using NASA data and imagery, accessible on modern browser-enabled devices. Older downloadable versions are no longer supported. Source: https://science.nasa.gov/eyes/"
+    "verification": "Current NASA Science Eyes page and FAQ checked 2026-12-22: NASA's Eyes is now a browser-based suite of 3D visualizations using NASA data and imagery, accessible on modern browser-enabled devices. Older downloadable versions are no longer supported. Source: https://science.nasa.gov/eyes/",
+    "levels": [
+      "Beginner"
+    ]
   },
   {
     "id": "PSC-032",
@@ -381,7 +484,10 @@
     "level": "Beginner",
     "platform": "Windows/macOS/Linux/iOS/Android/Web",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Zotero pages checked 2026-12-22: Zotero is a free, open-source research tool; its source code is primarily AGPL v3. Desktop/mobile clients are available, while cloud file storage has a free tier and paid plans. Source: https://www.zotero.org/about"
+    "verification": "Official Zotero pages checked 2026-12-22: Zotero is a free, open-source research tool; its source code is primarily AGPL v3. Desktop/mobile clients are available, while cloud file storage has a free tier and paid plans. Source: https://www.zotero.org/about",
+    "levels": [
+      "Beginner"
+    ]
   },
   {
     "id": "PSC-033",
@@ -393,7 +499,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official JabRef website and project repository checked 2026-12-22: JabRef is a free, open-source, cross-platform BibTeX/BibLaTeX reference manager; the project repository identifies the MIT licence. Source: https://jabref.org/"
+    "verification": "Official JabRef website and project repository checked 2026-12-22: JabRef is a free, open-source, cross-platform BibTeX/BibLaTeX reference manager; the project repository identifies the MIT licence. Source: https://jabref.org/",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-034",
@@ -402,10 +511,15 @@
     "description": "Collaborative LaTeX writing",
     "url": "https://www.overleaf.com/",
     "access": "Freemium proprietary web service; free plan available, paid plans add collaboration and other features",
-    "level": "Both",
+    "level": "All levels",
     "platform": "Web",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Overleaf plans page checked 2026-12-22: a free plan is available with one collaborator per project; paid plans provide expanded collaboration and other capabilities. Source: https://www.overleaf.com/user/subscription/plans"
+    "verification": "Official Overleaf plans page checked 2026-12-22: a free plan is available with one collaborator per project; paid plans provide expanded collaboration and other capabilities. Source: https://www.overleaf.com/user/subscription/plans",
+    "levels": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-035",
@@ -414,10 +528,15 @@
     "description": "Research preprint repository",
     "url": "https://arxiv.org/",
     "access": "Free access to preprints; authors select submission licences and retain/assign rights according to the chosen terms; metadata is CC0 1.0",
-    "level": "All",
+    "level": "All levels",
     "platform": "Web",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official arXiv licensing documentation checked 2026-12-22: arXiv metadata uses CC0 1.0; article reuse rights depend on the licence selected by the author and applicable copyright permissions. Source: https://github.com/arXiv/arxiv-docs/blob/develop/source/help/license/index.md"
+    "verification": "Official arXiv licensing documentation checked 2026-12-22: arXiv metadata uses CC0 1.0; article reuse rights depend on the licence selected by the author and applicable copyright permissions. Source: https://github.com/arXiv/arxiv-docs/blob/develop/source/help/license/index.md",
+    "levels": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-036",
@@ -426,10 +545,15 @@
     "description": "Researcher identifiers",
     "url": "https://orcid.org/",
     "access": "Free ORCID iD registration and registry use; privacy policy and Terms of Use apply",
-    "level": "All",
+    "level": "All levels",
     "platform": "Web",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official ORCID support page checked 2026-12-22: registration, record maintenance, sharing and registry search are free; users agree to ORCID's privacy policy and Terms of Use. Source: https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it"
+    "verification": "Official ORCID support page checked 2026-12-22: registration, record maintenance, sharing and registry search are free; users agree to ORCID's privacy policy and Terms of Use. Source: https://support.orcid.org/hc/en-us/articles/360006897334-What-is-an-ORCID-iD-and-how-do-I-use-it",
+    "levels": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-037",
@@ -441,7 +565,10 @@
     "level": "Advanced",
     "platform": "Web/API",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Materials Project API documentation checked 2026-12-22: API access requires users to register and generate an API key; automated bulk collection is subject to usage restrictions. Source: https://github.com/materialsproject/docs/blob/master/docs/open-apis/the-materials-api.md"
+    "verification": "Official Materials Project API documentation checked 2026-12-22: API access requires users to register and generate an API key; automated bulk collection is subject to usage restrictions. Source: https://github.com/materialsproject/docs/blob/master/docs/open-apis/the-materials-api.md",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-038",
@@ -450,10 +577,15 @@
     "description": "Thermochemical/spectroscopic data",
     "url": "https://webbook.nist.gov/",
     "access": "Public access; NIST data are subject to NIST disclaimers and Standard Reference Data/copyright conditions",
-    "level": "All",
+    "level": "All levels",
     "platform": "Web",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "NIST Chemistry WebBook and NIST copyright/disclaimer pages checked 2026-12-22: the WebBook provides public access to physical and chemical property data. NIST notes that some material may be copyrighted and that Standard Reference Data have specific conditions and disclaimers. Source: https://www.nist.gov/copyrights-disclaimers"
+    "verification": "NIST Chemistry WebBook and NIST copyright/disclaimer pages checked 2026-12-22: the WebBook provides public access to physical and chemical property data. NIST notes that some material may be copyrighted and that Standard Reference Data have specific conditions and disclaimers. Source: https://www.nist.gov/copyrights-disclaimers",
+    "levels": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-039",
@@ -465,7 +597,10 @@
     "level": "Advanced",
     "platform": "Web/API",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "NOMAD and FAIRmat project information checked 2026-12-22: the hosted NOMAD Central Platform is free and open to all; published research data can be downloaded and reused under CC BY 4.0. Software deployment and plugin terms should be checked separately. Sources: https://about.nomad-lab.eu/ and https://nomad-coe.eu/nomad-lab/nomad-nomad-lab"
+    "verification": "NOMAD and FAIRmat project information checked 2026-12-22: the hosted NOMAD Central Platform is free and open to all; published research data can be downloaded and reused under CC BY 4.0. Software deployment and plugin terms should be checked separately. Sources: https://about.nomad-lab.eu/ and https://nomad-coe.eu/nomad-lab/nomad-nomad-lab",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-040",
@@ -474,10 +609,15 @@
     "description": "NASA catalogue of public datasets and links to data hosted across NASA archives",
     "url": "https://data.nasa.gov/",
     "access": "Generally open; individual dataset terms apply",
-    "level": "All",
+    "level": "All levels",
     "platform": "Web/API",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official NASA Open Data Portal about page checked 2026-12-22: data.nasa.gov is primarily a public metadata catalogue; many dataset records link to the actual data hosted in other NASA archives. Dataset-level terms may differ. Source: https://data.nasa.gov/about"
+    "verification": "Official NASA Open Data Portal about page checked 2026-12-22: data.nasa.gov is primarily a public metadata catalogue; many dataset records link to the actual data hosted in other NASA archives. Dataset-level terms may differ. Source: https://data.nasa.gov/about",
+    "levels": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-041",
@@ -489,7 +629,10 @@
     "level": "Intermediate",
     "platform": "Python; Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official scikit-learn project metadata and README checked 2026-12-22: scikit-learn is distributed under the 3-Clause BSD licence. Its current package metadata specifies Python 3.12 or later; users should check current installation requirements. Source: https://github.com/scikit-learn/scikit-learn"
+    "verification": "Official scikit-learn project metadata and README checked 2026-12-22: scikit-learn is distributed under the 3-Clause BSD licence. Its current package metadata specifies Python 3.12 or later; users should check current installation requirements. Source: https://github.com/scikit-learn/scikit-learn",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-042",
@@ -501,7 +644,10 @@
     "level": "Advanced",
     "platform": "Python; Windows/macOS/Linux; supported accelerators vary",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "PyTorch project metadata checked 2026-12-22: the main project licence is BSD 3-Clause, while the distribution records multiple licences for third-party components. Source: https://github.com/pytorch/pytorch"
+    "verification": "PyTorch project metadata checked 2026-12-22: the main project licence is BSD 3-Clause, while the distribution records multiple licences for third-party components. Source: https://github.com/pytorch/pytorch",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-043",
@@ -513,7 +659,10 @@
     "level": "Advanced",
     "platform": "Python; platform and accelerator support vary",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official TensorFlow repository and package source checked 2026-12-22: TensorFlow is an open-source machine-learning platform distributed under Apache License 2.0. Supported builds and accelerator combinations vary by operating system and release. Source: https://github.com/tensorflow/tensorflow"
+    "verification": "Official TensorFlow repository and package source checked 2026-12-22: TensorFlow is an open-source machine-learning platform distributed under Apache License 2.0. Supported builds and accelerator combinations vary by operating system and release. Source: https://github.com/tensorflow/tensorflow",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-044",
@@ -525,7 +674,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Python; backend-dependent",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Keras project repository checked 2026-12-22: Keras is distributed under Apache License 2.0. Keras 3 supports multiple backends, including JAX, TensorFlow and PyTorch; backend support and dependencies should be checked for the chosen environment. Source: https://github.com/keras-team/keras"
+    "verification": "Official Keras project repository checked 2026-12-22: Keras is distributed under Apache License 2.0. Keras 3 supports multiple backends, including JAX, TensorFlow and PyTorch; backend support and dependencies should be checked for the chosen environment. Source: https://github.com/keras-team/keras",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-045",
@@ -537,7 +690,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Python; local and server deployments",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official MLflow site checked 2026-12-22: MLflow identifies itself as open source under Apache License 2.0. Source: https://mlflow.org/"
+    "verification": "Official MLflow site checked 2026-12-22: MLflow identifies itself as open source under Apache License 2.0. Source: https://mlflow.org/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-046",
@@ -549,7 +706,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Python, R and other supported interfaces",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official XGBoost project repository checked 2026-12-22: the project is distributed under Apache License 2.0. Source: https://github.com/dmlc/xgboost"
+    "verification": "Official XGBoost project repository checked 2026-12-22: the project is distributed under Apache License 2.0. Source: https://github.com/dmlc/xgboost",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-047",
@@ -561,7 +722,10 @@
     "level": "Advanced",
     "platform": "Windows",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official University of Ghent SCAPS page checked 2026-12-22: access is provided to the PV research community on request; users must not sell or redistribute the software and should cite SCAPS when publishing results. The page headline describes SCAPS 3.8 (May 2020), while its history also lists later 3.3.11 updates (2024); confirm the exact current build with the maintainers before installation. Source: https://scaps.elis.ugent.be/"
+    "verification": "Official University of Ghent SCAPS page checked 2026-12-22: access is provided to the PV research community on request; users must not sell or redistribute the software and should cite SCAPS when publishing results. The page headline describes SCAPS 3.8 (May 2020), while its history also lists later 3.3.11 updates (2024); confirm the exact current build with the maintainers before installation. Source: https://scaps.elis.ugent.be/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-048",
@@ -573,7 +737,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official SAM Open Source page checked 2026-12-22: source code is publicly available under BSD 3-Clause; the desktop application is free and official releases are provided for Windows, macOS and Linux. Some included libraries have separate terms. Source: https://sam.nlr.gov/sam-open-source"
+    "verification": "Official SAM Open Source page checked 2026-12-22: source code is publicly available under BSD 3-Clause; the desktop application is free and official releases are provided for Windows, macOS and Linux. Some included libraries have separate terms. Source: https://sam.nlr.gov/sam-open-source",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-049",
@@ -585,7 +753,10 @@
     "level": "Advanced",
     "platform": "Python; Windows executable also documented",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official NIST Sesame page checked 2026-12-22: Sesame is an open-source 1D/2D drift-diffusion-Poisson solver for optoelectronic devices, including solar cells and LEDs, distributed under the 3-Clause BSD licence. A compiled Windows version and tutorials are provided. Source: https://pages.nist.gov/sesame/"
+    "verification": "Official NIST Sesame page checked 2026-12-22: Sesame is an open-source 1D/2D drift-diffusion-Poisson solver for optoelectronic devices, including solar cells and LEDs, distributed under the 3-Clause BSD licence. A compiled Windows version and tutorials are provided. Source: https://pages.nist.gov/sesame/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-050",
@@ -597,7 +768,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Python; cross-platform",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "pvlib-python project metadata checked 2026-12-22: the package is licensed under BSD-3-Clause and is classified as OS independent. Source: https://pypi.org/project/pvlib/"
+    "verification": "pvlib-python project metadata checked 2026-12-22: the package is licensed under BSD-3-Clause and is classified as OS independent. Source: https://pypi.org/project/pvlib/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-051",
@@ -609,7 +784,10 @@
     "level": "Advanced",
     "platform": "Windows/macOS/Linux; parallel CPU and supported GPU builds",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official LAMMPS documentation checked 2026-12-22: LAMMPS is available free of charge under GNU GPL v2; redistribution of modified versions is subject to GPL obligations. Source: https://docs.lammps.org/stable/Intro_opensource.html"
+    "verification": "Official LAMMPS documentation checked 2026-12-22: LAMMPS is available free of charge under GNU GPL v2; redistribution of modified versions is subject to GPL obligations. Source: https://docs.lammps.org/stable/Intro_opensource.html",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-052",
@@ -621,7 +799,10 @@
     "level": "Advanced",
     "platform": "Linux/macOS; parallel CPU and supported GPU builds",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official CP2K project pages checked 2026-12-22: source code is freely available under the GPL; the project describes quantum-chemistry and solid-state atomistic simulation capabilities. Platform installation routes differ; precompiled optimized single-node builds are listed for Linux. Source: https://www.cp2k.org/download/"
+    "verification": "Official CP2K project pages checked 2026-12-22: source code is freely available under the GPL; the project describes quantum-chemistry and solid-state atomistic simulation capabilities. Platform installation routes differ; precompiled optimized single-node builds are listed for Linux. Source: https://www.cp2k.org/download/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-053",
@@ -633,7 +814,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Python; cross-platform",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official ASE documentation checked 2026-12-22: ASE is a set of Python tools and modules for setting up, manipulating, running, visualizing and analysing atomistic simulations; code is available under the GNU LGPL. Source: https://ase.gitlab.io/ase/"
+    "verification": "Official ASE documentation checked 2026-12-22: ASE is a set of Python tools and modules for setting up, manipulating, running, visualizing and analysing atomistic simulations; code is available under the GNU LGPL. Source: https://ase.gitlab.io/ase/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-054",
@@ -645,7 +830,10 @@
     "level": "Advanced",
     "platform": "Linux/macOS/Windows builds; hardware acceleration varies",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "GROMACS 2026.1 official documentation checked 2026-12-22: the entire GROMACS package is available under GNU LGPL v2.1 or later. Windows and GPU/accelerator support depend on the selected build and hardware. Source: https://manual.gromacs.org/documentation/current/"
+    "verification": "GROMACS 2026.1 official documentation checked 2026-12-22: the entire GROMACS package is available under GNU LGPL v2.1 or later. Windows and GPU/accelerator support depend on the selected build and hardware. Source: https://manual.gromacs.org/documentation/current/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-055",
@@ -657,7 +845,10 @@
     "level": "Advanced",
     "platform": "Python; cross-platform",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Phonopy documentation and package metadata checked 2026-12-22: current Phonopy is open source under BSD-3-Clause. Version 4 introduces breaking changes from version 3, so existing workflows should consult the migration guide. Source: https://phonopy.github.io/phonopy/"
+    "verification": "Official Phonopy documentation and package metadata checked 2026-12-22: current Phonopy is open source under BSD-3-Clause. Version 4 introduces breaking changes from version 3, so existing workflows should consult the migration guide. Source: https://phonopy.github.io/phonopy/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-056",
@@ -669,7 +860,10 @@
     "level": "Advanced",
     "platform": "Linux/macOS/Windows via supported builds and interfaces",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official PLUMED project page checked 2026-12-22: PLUMED is an open-source molecular-dynamics plugin/library and identifies its licence as LGPL. Source: https://www.plumed.org/"
+    "verification": "Official PLUMED project page checked 2026-12-22: PLUMED is an open-source molecular-dynamics plugin/library and identifies its licence as LGPL. Source: https://www.plumed.org/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-057",
@@ -681,7 +875,10 @@
     "level": "Advanced",
     "platform": "Linux/macOS/Windows; installation method varies by platform",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official FEniCS project and download pages checked 2026-12-22: FEniCSx 0.12 is the current generation; the project recommends it for new users and documents installation on Linux, macOS and Windows. Legacy FEniCS is largely unmaintained. Source: https://fenicsproject.org/download/"
+    "verification": "Official FEniCS project and download pages checked 2026-12-22: FEniCSx 0.12 is the current generation; the project recommends it for new users and documents installation on Linux, macOS and Windows. Legacy FEniCS is largely unmaintained. Source: https://fenicsproject.org/download/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-058",
@@ -693,7 +890,10 @@
     "level": "Advanced",
     "platform": "Primarily Linux; Windows/macOS use supported environments or distributions",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official OpenFOAM Foundation licence page checked 2026-12-22: the Foundation distribution is free and open source under the GNU GPL. Distinguish this distribution from other OpenFOAM distributions. Source: https://openfoam.org/licence/"
+    "verification": "Official OpenFOAM Foundation licence page checked 2026-12-22: the Foundation distribution is free and open source under the GNU GPL. Distinguish this distribution from other OpenFOAM distributions. Source: https://openfoam.org/licence/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-059",
@@ -705,7 +905,10 @@
     "level": "Advanced",
     "platform": "Linux/macOS; Windows through Docker or WSL",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official MOOSE Framework workshop documentation checked 2026-12-22: the framework is licensed under LGPL 2.1 and documents Linux, macOS and Windows workflows using Docker or WSL. Source: https://mooseframework.inl.gov/docs/site/user_workshop/index.html"
+    "verification": "Official MOOSE Framework workshop documentation checked 2026-12-22: the framework is licensed under LGPL 2.1 and documents Linux, macOS and Windows workflows using Docker or WSL. Source: https://mooseframework.inl.gov/docs/site/user_workshop/index.html",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-060",
@@ -717,7 +920,10 @@
     "level": "Advanced",
     "platform": "Windows/Linux; macOS build availability should be checked",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Elmer official source repository and CSC technical documentation checked 2026-12-22: Elmer is an open-source multiphysics finite-element suite; code components use GPL and LGPL terms. Current project releases include 26.2.1 (April 2026), with Windows and Linux binaries and source-build routes for additional platforms. Sources: https://github.com/ElmerCSC/elmerfem and https://docs.csc.fi/apps/elmer/"
+    "verification": "Elmer official source repository and CSC technical documentation checked 2026-12-22: Elmer is an open-source multiphysics finite-element suite; code components use GPL and LGPL terms. Current project releases include 26.2.1 (April 2026), with Windows and Linux binaries and source-build routes for additional platforms. Sources: https://github.com/ElmerCSC/elmerfem and https://docs.csc.fi/apps/elmer/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-061",
@@ -729,7 +935,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Qucs-S official project site checked 2026-12-22: current stable release 26.2.0 is listed, with Windows, Linux and macOS installation routes. Fedora's package metadata identifies GPL-2.0-or-later; bundled simulation engines retain their own licences. Sources: https://ra3xdh.github.io/ and https://packages.fedoraproject.org/pkgs/qucs-s/qucs-s/"
+    "verification": "Qucs-S official project site checked 2026-12-22: current stable release 26.2.0 is listed, with Windows, Linux and macOS installation routes. Fedora's package metadata identifies GPL-2.0-or-later; bundled simulation engines retain their own licences. Sources: https://ra3xdh.github.io/ and https://packages.fedoraproject.org/pkgs/qucs-s/qucs-s/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-062",
@@ -741,7 +951,10 @@
     "level": "Advanced",
     "platform": "Linux/Windows/macOS; hardware support depends on drivers and SDR device",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official GNU Radio documentation checked 2026-12-22: GNU Radio is a free/open-source software radio and signal-processing toolkit; the project identifies its licence as GPL v3 or later. Source: https://wiki.gnuradio.org/index.php/FAQ"
+    "verification": "Official GNU Radio documentation checked 2026-12-22: GNU Radio is a free/open-source software radio and signal-processing toolkit; the project identifies its licence as GPL v3 or later. Source: https://wiki.gnuradio.org/index.php/FAQ",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-063",
@@ -753,7 +966,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux; supported device list varies",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "sigrok project repository metadata checked 2026-12-22 identifies PulseView under GPL-3.0. Official download listings include Windows, macOS and Linux builds; stable and nightly packages should be distinguished when selecting a release. Source: https://sigrok.org/wiki/PulseView"
+    "verification": "sigrok project repository metadata checked 2026-12-22 identifies PulseView under GPL-3.0. Official download listings include Windows, macOS and Linux builds; stable and nightly packages should be distinguished when selecting a release. Source: https://sigrok.org/wiki/PulseView",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-064",
@@ -765,7 +981,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Python; Windows/Linux/macOS",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "PyVISA package metadata and project licence checked 2026-12-22: PyVISA is MIT-licensed and supports instrument control through GPIB, RS-232, USB and Ethernet interfaces. Vendor VISA implementations/backends have separate terms. Source: https://pypi.org/project/PyVISA/"
+    "verification": "PyVISA package metadata and project licence checked 2026-12-22: PyVISA is MIT-licensed and supports instrument control through GPIB, RS-232, USB and Ethernet interfaces. Vendor VISA implementations/backends have separate terms. Source: https://pypi.org/project/PyVISA/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-065",
@@ -777,7 +997,10 @@
     "level": "Advanced",
     "platform": "Python; Windows/macOS/Linux; commonly used with Jupyter",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official QCoDeS documentation checked 2026-12-22: QCoDeS is distributed under the MIT licence. Instrument compatibility depends on available drivers and hardware interfaces. Source: https://qcodes.github.io/Qcodes/"
+    "verification": "Official QCoDeS documentation checked 2026-12-22: QCoDeS is distributed under the MIT licence. Instrument compatibility depends on available drivers and hardware interfaces. Source: https://qcodes.github.io/Qcodes/",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-066",
@@ -789,7 +1012,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Windows; macOS/Linux availability and feature support depend on edition and release",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official NI licensing and edition pages checked 2026-12-22: commercial use requires a paid licence; the Community Edition is free only for personal, non-commercial, non-industrial use. macOS and Linux availability varies by release and edition. Source: https://www.ni.com/en-in/shop/labview/select-edition.html"
+    "verification": "Official NI licensing and edition pages checked 2026-12-22: commercial use requires a paid licence; the Community Edition is free only for personal, non-commercial, non-industrial use. macOS and Linux availability varies by release and edition. Source: https://www.ni.com/en-in/shop/labview/select-edition.html",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-067",
@@ -801,7 +1028,11 @@
     "level": "Beginner–Intermediate",
     "platform": "Windows 10+, macOS 10.15+, Linux 64-bit; board and driver support varies",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Arduino documentation checked 2026-12-22: Arduino IDE 2 is open source and the current installation guide specifies Windows 10+, macOS 10.15+ and 64-bit Linux. Board packages and libraries may carry separate terms. Source: https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing"
+    "verification": "Official Arduino documentation checked 2026-12-22: Arduino IDE 2 is open source and the current installation guide specifies Windows 10+, macOS 10.15+ and 64-bit Linux. Board packages and libraries may carry separate terms. Source: https://docs.arduino.cc/software/ide-v2/tutorials/getting-started/ide-v2-downloading-and-installing",
+    "levels": [
+      "Beginner",
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-068",
@@ -813,7 +1044,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux/FreeBSD; IDE integration depends on editor",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official PlatformIO Core documentation and repository checked 2026-12-22: PlatformIO Core is Apache 2.0 licensed and runs on Windows, macOS, Linux and FreeBSD. The VS Code extension is one of several front ends. Source: https://github.com/platformio/platformio-core"
+    "verification": "Official PlatformIO Core documentation and repository checked 2026-12-22: PlatformIO Core is Apache 2.0 licensed and runs on Windows, macOS, Linux and FreeBSD. The VS Code extension is one of several front ends. Source: https://github.com/platformio/platformio-core",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-069",
@@ -825,7 +1060,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Windows/Linux/macOS; Docker support",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official OpenTAP FAQ and project licence checked 2026-12-22: core OpenTAP code is under Mozilla Public License 2.0; plugins can be proprietary or use other terms. Source: https://opentap.io/faq"
+    "verification": "Official OpenTAP FAQ and project licence checked 2026-12-22: core OpenTAP code is under Mozilla Public License 2.0; plugins can be proprietary or use other terms. Source: https://opentap.io/faq",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-070",
@@ -837,7 +1076,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Python; cross-platform subject to instrument drivers",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "PyMeasure package page checked 2026-12-22: PyMeasure provides instrument classes and experiment-procedure tools for measurement automation; the project is actively developed and package metadata identifies the MIT licence. Source: https://pypi.org/project/PyMeasure/"
+    "verification": "PyMeasure package page checked 2026-12-22: PyMeasure provides instrument classes and experiment-procedure tools for measurement automation; the project is actively developed and package metadata identifies the MIT licence. Source: https://pypi.org/project/PyMeasure/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-071",
@@ -849,7 +1092,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux and other Java SE platforms; Java 8 or later",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official TOPCAT site checked 2026-12-22: current release 4.10-8 (21 August 2026) supports Java SE 8+ and runs across Windows, macOS and Linux; the program is GPL-licensed, with some library code under LGPL. Source: https://www.star.bristol.ac.uk/~mbt/topcat/"
+    "verification": "Official TOPCAT site checked 2026-12-22: current release 4.10-8 (21 August 2026) supports Java SE 8+ and runs across Windows, macOS and Linux; the program is GPL-licensed, with some library code under LGPL. Source: https://www.star.bristol.ac.uk/~mbt/topcat/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-072",
@@ -861,7 +1108,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Linux/macOS/Windows; release support varies",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official SAOImage DS9 about page checked 2026-12-22: DS9 is a stand-alone astronomical image and data-visualization application supporting FITS images and tables; the page identifies GPL v3 as part of its licensing. Review bundled component notices for redistribution. Source: https://sites.google.com/cfa.harvard.edu/saoimageds9/about"
+    "verification": "Official SAOImage DS9 about page checked 2026-12-22: DS9 is a stand-alone astronomical image and data-visualization application supporting FITS images and tables; the page identifies GPL v3 as part of its licensing. Review bundled component notices for redistribution. Source: https://sites.google.com/cfa.harvard.edu/saoimageds9/about",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-073",
@@ -870,10 +1121,15 @@
     "description": "Literature discovery and bibliographic database for astronomy, astrophysics and physics, with linked publications, citations and research metadata.",
     "url": "https://ui.adsabs.harvard.edu/",
     "access": "Free literature search; API access requires an API token and is subject to usage/rate-limit policies",
-    "level": "All",
+    "level": "All levels",
     "platform": "Web/API",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official NASA Astrophysics Data System API documentation checked 2026-12-22: the developer API supports search, metrics and export functions; users can obtain an API token and must observe the published API rate-limit policy. Source: https://ui.adsabs.harvard.edu/help/api/"
+    "verification": "Official NASA Astrophysics Data System API documentation checked 2026-12-22: the developer API supports search, metrics and export functions; users can obtain an API token and must observe the published API rate-limit policy. Source: https://ui.adsabs.harvard.edu/help/api/",
+    "levels": [
+      "Beginner",
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-074",
@@ -885,7 +1141,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Web/API",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "SIMBAD service information checked 2026-12-22: the astronomical database is free to use without registration under the Open Database License (ODbL), and users are asked to cite the original SIMBAD paper. Source: https://simbad.cds.unistra.fr/simbad/"
+    "verification": "SIMBAD service information checked 2026-12-22: the astronomical database is free to use without registration under the Open Database License (ODbL), and users are asked to cite the original SIMBAD paper. Source: https://simbad.cds.unistra.fr/simbad/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-075",
@@ -897,7 +1157,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official Maxima project download page checked 2026-12-22: Maxima is a GPL computer algebra system; current Windows and source packages are listed on the project download page. Source: https://sourceforge.net/projects/maxima/files/"
+    "verification": "Official Maxima project download page checked 2026-12-22: Maxima is a GPL computer algebra system; current Windows and source packages are listed on the project download page. Source: https://sourceforge.net/projects/maxima/files/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-076",
@@ -909,7 +1173,11 @@
     "level": "Intermediate–Advanced",
     "platform": "Python; cross-platform",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official SymPy website and project repository checked 2026-12-22: SymPy is a Python-based computer algebra system distributed under the New BSD licence. Source: https://www.sympy.org/"
+    "verification": "Official SymPy website and project repository checked 2026-12-22: SymPy is a Python-based computer algebra system distributed under the New BSD licence. Source: https://www.sympy.org/",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-077",
@@ -921,7 +1189,10 @@
     "level": "Advanced",
     "platform": "C; Unix-like systems and supported ports",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official GNU Scientific Library reference manual checked 2026-12-22: GSL is a C numerical-computing library whose source code is distributed under the GNU GPL. The manual covers numerical routines including linear algebra, FFTs, statistics, integration and differential equations. Source: https://www.gnu.org/software/gsl/doc/latex/gsl-ref.pdf"
+    "verification": "Official GNU Scientific Library reference manual checked 2026-12-22: GSL is a C numerical-computing library whose source code is distributed under the GNU GPL. The manual covers numerical routines including linear algebra, FFTs, statistics, integration and differential equations. Source: https://www.gnu.org/software/gsl/doc/latex/gsl-ref.pdf",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-078",
@@ -933,7 +1204,10 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official QGIS website checked 2026-12-22: QGIS is a free, open-source GIS released under GNU GPL v2 or later and available for Windows, macOS and Linux. Source: https://qgis.org/"
+    "verification": "Official QGIS website checked 2026-12-22: QGIS is a free, open-source GIS released under GNU GPL v2 or later and available for Windows, macOS and Linux. Source: https://qgis.org/",
+    "levels": [
+      "Intermediate"
+    ]
   },
   {
     "id": "PSC-079",
@@ -945,7 +1219,10 @@
     "level": "Advanced",
     "platform": "Primarily Linux/Unix and supported HPC systems; macOS and other configurations depend on compiler and build environment. MPI/OpenMP for parallel builds.",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official NSF NCAR/MMM and WRF project sources checked 2026-12-22: the current-version page lists WRF 4.8.0. The official public-domain notice states that NCAR/UCAR make no proprietary claims and make WRF available for any person or entity without fee or charge; users are asked to include the notice in copies, and WRF is a registered UCAR trademark. Build requirements include Fortran and C compilers, netCDF-C and netCDF-Fortran; MPI or OpenMP is needed for the corresponding parallel workflows. WPS and real-data workflows may require additional libraries and meteorological/static input data. First-time users are asked to register for usage metrics. Sources: https://www.mmm.ucar.edu/models/wrf, https://www2.mmm.ucar.edu/wrf/site/public_domain_notice.html, https://www2.mmm.ucar.edu/wrf/site/users_guide/compiling.html, and https://www2.mmm.ucar.edu/wrf/site/online_learning/compiling_tutorial.html"
+    "verification": "Official NSF NCAR/MMM and WRF project sources checked 2026-12-22: the current-version page lists WRF 4.8.0. The official public-domain notice states that NCAR/UCAR make no proprietary claims and make WRF available for any person or entity without fee or charge; users are asked to include the notice in copies, and WRF is a registered UCAR trademark. Build requirements include Fortran and C compilers, netCDF-C and netCDF-Fortran; MPI or OpenMP is needed for the corresponding parallel workflows. WPS and real-data workflows may require additional libraries and meteorological/static input data. First-time users are asked to register for usage metrics. Sources: https://www.mmm.ucar.edu/models/wrf, https://www2.mmm.ucar.edu/wrf/site/public_domain_notice.html, https://www2.mmm.ucar.edu/wrf/site/users_guide/compiling.html, and https://www2.mmm.ucar.edu/wrf/site/online_learning/compiling_tutorial.html",
+    "levels": [
+      "Advanced"
+    ]
   },
   {
     "id": "PSC-080",
@@ -957,6 +1234,9 @@
     "level": "Advanced",
     "platform": "Python; Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official OpenMDAO website and package metadata checked 2026-12-22: OpenMDAO is a multidisciplinary design analysis and optimization framework released under Apache License 2.0; current package metadata lists Windows, macOS and Linux support. Source: https://openmdao.org/what-is-openmdao/"
+    "verification": "Official OpenMDAO website and package metadata checked 2026-12-22: OpenMDAO is a multidisciplinary design analysis and optimization framework released under Apache License 2.0; current package metadata lists Windows, macOS and Linux support. Source: https://openmdao.org/what-is-openmdao/",
+    "levels": [
+      "Advanced"
+    ]
   }
 ]
