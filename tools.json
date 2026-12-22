@@ -653,11 +653,11 @@
     "name": "Phonopy",
     "description": "Open-source package for harmonic and quasi-harmonic phonon calculations, including phonon dispersions, density of states and thermal properties.",
     "url": "https://phonopy.github.io/phonopy/",
-    "access": "Free and open source; confirm current package licence",
+    "access": "Free and open source; BSD 3-Clause licence (New BSD)",
     "level": "Advanced",
     "platform": "Python; cross-platform",
-    "status": "Pre-publication review required",
-    "verification": "Official documentation identified. Note that major-version changes may alter command-line workflows; check migration guidance, supported interfaces and licence before use."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Phonopy documentation and package metadata checked 2026-12-22: current Phonopy is open source under BSD-3-Clause. Version 4 introduces breaking changes from version 3, so existing workflows should consult the migration guide. Source: https://phonopy.github.io/phonopy/"
   },
   {
     "id": "PSC-056",
@@ -675,13 +675,13 @@
     "id": "PSC-057",
     "category": "Physics & Simulation",
     "name": "FEniCS",
-    "description": "Open-source computing platform for solving partial differential equations using the finite-element method, with Python and C++ workflows.",
+    "description": "Finite-element computing platform for solving partial differential equations",
     "url": "https://fenicsproject.org/",
     "access": "Free and open source; component licences should be checked",
     "level": "Advanced",
-    "platform": "Linux/macOS; Windows through supported environments such as WSL or containers",
-    "status": "Pre-publication review required",
-    "verification": "Official project website identified. Distinguish legacy FEniCS from current FEniCSx/DOLFINx documentation and verify component versions, installation route and licences."
+    "platform": "Linux/macOS/Windows; installation method varies by platform",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official FEniCS project and download pages checked 2026-12-22: FEniCSx 0.12 is the current generation; the project recommends it for new users and documents installation on Linux, macOS and Windows. Legacy FEniCS is largely unmaintained. Source: https://fenicsproject.org/download/"
   },
   {
     "id": "PSC-058",
@@ -701,11 +701,11 @@
     "name": "MOOSE Framework",
     "description": "Finite-element multiphysics framework for building coupled simulations involving heat transfer, mechanics, fluid flow, electromagnetics and other physics.",
     "url": "https://mooseframework.inl.gov/",
-    "access": "Free and open source; LGPL v2.1",
+    "access": "Free and open source; LGPL 2.1",
     "level": "Advanced",
-    "platform": "Linux/macOS; Windows via supported Docker or WSL workflows",
-    "status": "Pre-publication review required",
-    "verification": "Official Idaho National Laboratory framework documentation identified. Check current modules, installation pathway, computational requirements and application-specific validation."
+    "platform": "Linux/macOS; Windows through Docker or WSL",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official MOOSE Framework workshop documentation checked 2026-12-22: the framework is licensed under LGPL 2.1 and documents Linux, macOS and Windows workflows using Docker or WSL. Source: https://mooseframework.inl.gov/docs/site/user_workshop/index.html"
   },
   {
     "id": "PSC-060",
@@ -740,8 +740,8 @@
     "access": "Free and open source; GNU GPL v3 or later",
     "level": "Advanced",
     "platform": "Linux/Windows/macOS; hardware support depends on drivers and SDR device",
-    "status": "Pre-publication review required",
-    "verification": "Official GNU Radio resources describe the toolkit, supported operating systems and GPL licensing. Check the current release, hardware drivers, RF regulations and device compatibility before connecting transmit-capable hardware."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official GNU Radio documentation checked 2026-12-22: GNU Radio is a free/open-source software radio and signal-processing toolkit; the project identifies its licence as GPL v3 or later. Source: https://wiki.gnuradio.org/index.php/FAQ"
   },
   {
     "id": "PSC-063",
@@ -773,11 +773,11 @@
     "name": "QCoDeS",
     "description": "Python-based modular data-acquisition and experiment-control framework for automating measurements, instrument drivers, parameter sweeps and reproducible experimental workflows.",
     "url": "https://qcodes.github.io/Qcodes/",
-    "access": "Free and open source; confirm current project licence and instrument-driver terms",
+    "access": "Free and open source; MIT licence",
     "level": "Advanced",
     "platform": "Python; Windows/macOS/Linux; commonly used with Jupyter",
-    "status": "Pre-publication review required",
-    "verification": "Official QCoDeS documentation describes a modular framework for physics experiments and data acquisition. Check the current Python requirement, supported instrument drivers, data formats and project licence."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official QCoDeS documentation checked 2026-12-22: QCoDeS is distributed under the MIT licence. Instrument compatibility depends on available drivers and hardware interfaces. Source: https://qcodes.github.io/Qcodes/"
   },
   {
     "id": "PSC-066",
@@ -821,11 +821,11 @@
     "name": "OpenTAP",
     "description": "Open-source test-sequencing and automation engine for creating, executing and extending repeatable hardware and software test workflows through plugins.",
     "url": "https://opentap.io/",
-    "access": "Open source; Mozilla Public License 2.0 for core; plugin terms may differ",
+    "access": "Open source; Mozilla Public License 2.0 for OpenTAP core; plugin licences may differ",
     "level": "Intermediate–Advanced",
     "platform": "Windows/Linux/macOS; Docker support",
-    "status": "Pre-publication review required",
-    "verification": "OpenTAP's official FAQ documents the test automation engine, supported host platforms and MPL 2.0 core licence. Verify plugin-specific terms, instrument drivers and compatibility with the required test equipment."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official OpenTAP FAQ and project licence checked 2026-12-22: core OpenTAP code is under Mozilla Public License 2.0; plugins can be proprietary or use other terms. Source: https://opentap.io/faq"
   },
   {
     "id": "PSC-070",
@@ -881,11 +881,11 @@
     "name": "SIMBAD Astronomical Database",
     "description": "Reference database providing identifiers, basic data, bibliography and cross-identifications for astronomical objects outside the Solar System.",
     "url": "https://simbad.cds.unistra.fr/simbad/",
-    "access": "Free web access; data attribution and service-use policies apply",
+    "access": "Free web/API access; ODbL licence; cite the SIMBAD database as requested",
     "level": "Intermediate–Advanced",
     "platform": "Web/API",
-    "status": "Pre-publication review required",
-    "verification": "The CDS SIMBAD service provides astronomical object reference data. Check current query interfaces, service policies, data provenance and required acknowledgements."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "SIMBAD service information checked 2026-12-22: the astronomical database is free to use without registration under the Open Database License (ODbL), and users are asked to cite the original SIMBAD paper. Source: https://simbad.cds.unistra.fr/simbad/"
   },
   {
     "id": "PSC-075",
