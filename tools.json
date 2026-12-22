@@ -857,11 +857,11 @@
     "name": "SAOImage DS9",
     "description": "Astronomical imaging application for displaying, examining and analysing FITS images and multi-dimensional astronomical data.",
     "url": "https://ds9.si.edu/",
-    "access": "Free and open source; licence details to verify",
+    "access": "Free and open source; GPL v3 applies in part; bundled components may have separate licences",
     "level": "Intermediate–Advanced",
     "platform": "Linux/macOS/Windows; release support varies",
-    "status": "Pre-publication review required",
-    "verification": "The Smithsonian Astrophysical Observatory provides official DS9 resources and downloads. Check current OS packages, supported FITS features and licence before use."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official SAOImage DS9 about page checked 2026-12-22: DS9 is a stand-alone astronomical image and data-visualization application supporting FITS images and tables; the page identifies GPL v3 as part of its licensing. Review bundled component notices for redistribution. Source: https://sites.google.com/cfa.harvard.edu/saoimageds9/about"
   },
   {
     "id": "PSC-073",
@@ -893,11 +893,11 @@
     "name": "Maxima",
     "description": "Computer algebra system for symbolic manipulation, algebra, calculus, differential equations, matrices and mathematical visualisation workflows.",
     "url": "https://maxima.sourceforge.io/",
-    "access": "Free and open source; GNU GPL",
+    "access": "Free and open source; GNU General Public License (GPL)",
     "level": "Intermediate–Advanced",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "The official project site provides Maxima releases and documentation. Confirm current release packages, platform support, interface options and licence before publication."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Maxima project download page checked 2026-12-22: Maxima is a GPL computer algebra system; current Windows and source packages are listed on the project download page. Source: https://sourceforge.net/projects/maxima/files/"
   },
   {
     "id": "PSC-076",
@@ -905,11 +905,11 @@
     "name": "SymPy",
     "description": "Python-based symbolic mathematics library for algebra, calculus, equation solving, discrete mathematics, matrices and symbolic physics calculations.",
     "url": "https://www.sympy.org/",
-    "access": "Free and open source; BSD licence",
+    "access": "Free and open source; New BSD licence",
     "level": "Intermediate–Advanced",
     "platform": "Python; cross-platform",
-    "status": "Pre-publication review required",
-    "verification": "Official SymPy documentation describes its symbolic mathematics capabilities and installation. Check the current Python compatibility, release notes and licence."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official SymPy website and project repository checked 2026-12-22: SymPy is a Python-based computer algebra system distributed under the New BSD licence. Source: https://www.sympy.org/"
   },
   {
     "id": "PSC-077",
@@ -929,11 +929,11 @@
     "name": "QGIS",
     "description": "Open-source geographic information system for spatial data visualisation, mapping, geoprocessing and analysis relevant to environmental and Earth-science datasets.",
     "url": "https://qgis.org/",
-    "access": "Free and open source; GNU GPL",
+    "access": "Free and open source; GNU GPL version 2 or later",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "The official QGIS project provides downloads and documentation. Verify current long-term-release version, platform requirements, plugin compatibility and data-source licences."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official QGIS website checked 2026-12-22: QGIS is a free, open-source GIS released under GNU GPL v2 or later and available for Windows, macOS and Linux. Source: https://qgis.org/"
   },
   {
     "id": "PSC-079",
@@ -956,7 +956,7 @@
     "access": "Free and open source; Apache License 2.0",
     "level": "Advanced",
     "platform": "Python; Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official OpenMDAO documentation describes the framework, installation and examples. Confirm current Python requirements, supported dependencies and Apache 2.0 terms."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official OpenMDAO website and package metadata checked 2026-12-22: OpenMDAO is a multidisciplinary design analysis and optimization framework released under Apache License 2.0; current package metadata lists Windows, macOS and Linux support. Source: https://openmdao.org/what-is-openmdao/"
   }
 ]
