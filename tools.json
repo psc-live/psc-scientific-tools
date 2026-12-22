@@ -16,12 +16,12 @@
     "category": "Physics & Simulation",
     "name": "Tracker",
     "description": "Video-based motion analysis",
-    "url": "https://physlets.org/tracker/",
-    "access": "Free; open-source project",
+    "url": "https://opensourcephysics.github.io/tracker-website/",
+    "access": "Free and open source; GNU GPL v3",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Tracker website checked 2026-12-22: Tracker is a free video-analysis and modelling tool for physics education, with installers for Windows, macOS and Linux; the project identifies GPL v3 as its licence. Source: https://opensourcephysics.github.io/tracker-website/"
   },
   {
     "id": "PSC-003",
@@ -41,23 +41,23 @@
     "name": "GeoGebra",
     "description": "Mathematical visualization",
     "url": "https://www.geogebra.org/",
-    "access": "Free core access; usage/licensing conditions vary",
+    "access": "Free for non-commercial use; commercial use requires a separate licence; source code is EUPL 1.2",
     "level": "Beginner–Intermediate",
     "platform": "Web/apps",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official GeoGebra licensing page checked 2026-12-22: apps and materials are free for non-commercial use; commercial use requires a separate licence. GeoGebra source code is EUPL 1.2, while installers, web services and content have separate terms. Source: https://www.geogebra.org/license"
   },
   {
     "id": "PSC-005",
     "category": "Physics & Simulation",
     "name": "Algodoo",
     "description": "Interactive mechanics sandbox",
-    "url": "http://www.algodoo.com/",
-    "access": "Free download; current licence to reconfirm",
+    "url": "https://www.algodoo.com/",
+    "access": "Proprietary software; free Mac/PC downloads; iPad version is offered through the App Store",
     "level": "Beginner",
-    "platform": "Windows/macOS/iPad",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "platform": "Windows/macOS/iPadOS",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Algodoo download and licence pages checked 2026-12-22: free Mac and PC downloads are available, while the iPad version is offered through the App Store; Algodoo remains proprietary software. Source: https://www.algodoo.com/license-agreement/"
   },
   {
     "id": "PSC-006",
@@ -116,8 +116,8 @@
     "access": "Open source; MIT licence",
     "level": "Advanced",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official Julia website checked 2026-12-22: Julia is an open-source project made available under the MIT licence and supports multiple platforms. Source: https://julialang.org/"
   },
   {
     "id": "PSC-011",
@@ -149,11 +149,11 @@
     "name": "ABINIT",
     "description": "DFT and materials properties",
     "url": "https://www.abinit.org/",
-    "access": "Free software; GPL",
+    "access": "Free software; GNU GPL version 3 (GPL-3.0)",
     "level": "Advanced",
     "platform": "Cross-platform packages",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "ABINIT project repository metadata checked 2026-12-22 identifies the software licence as GPL-3.0; the official project site describes its current materials-science simulation capabilities and release. Source: https://www.abinit.org/"
   },
   {
     "id": "PSC-014",
@@ -161,11 +161,11 @@
     "name": "GPAW",
     "description": "DFT and electronic structure",
     "url": "https://gpaw.readthedocs.io/",
-    "access": "Open source; GPL",
+    "access": "Free software; GNU GPL version 3 or later",
     "level": "Advanced",
     "platform": "Python environments",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "GPAW official documentation checked 2026-12-22: GPAW is a Python-based density-functional-theory code using the projector-augmented-wave method; current documentation reports release 26.11.0 (30 November 2026). GPL v3+ is confirmed by the project's published software metadata. Source: https://gpaw.readthedocs.io/"
   },
   {
     "id": "PSC-015",
@@ -173,11 +173,11 @@
     "name": "VESTA",
     "description": "Crystal and volumetric visualization",
     "url": "https://jp-minerals.org/vesta/en/",
-    "access": "Free use conditions; commercial terms need checking",
+    "access": "Free for non-commercial users; commercial use requires separate permission/terms",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official VESTA page checked 2026-12-22: VESTA is a 3D visualization program for crystal structures and volumetric data, runs on Windows, macOS and Linux, and is provided free of charge to non-commercial users. Source: https://jp-minerals.org/vesta/en/"
   },
   {
     "id": "PSC-016",
@@ -209,11 +209,11 @@
     "name": "Open Babel",
     "description": "Molecular file conversion",
     "url": "https://openbabel.org/",
-    "access": "Open source; GPL",
+    "access": "Free and open source; GNU GPL version 2",
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
-    "status": "Pre-publication review required",
-    "verification": "Official landing page identified; confirm current terms, version, OS support and exact licence before publishing."
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Open Babel project documentation and release metadata checked 2026-12-22: Open Babel is a chemical-data toolbox for searching, converting and analysing molecular formats; the project is distributed under GNU GPL v2. Source: https://openbabel.org/"
   },
   {
     "id": "PSC-019",
