@@ -93,7 +93,7 @@
     "level": "Intermediate",
     "platform": "Windows/macOS/Linux",
     "status": "Official source reviewed — 2026-12-22",
-    "verification": "Official GNU Octave project site checked 2026-12-22: Octave is free software under the GNU GPL and supports GNU/Linux, macOS, BSD and Microsoft Windows. Official project site: https://gnu-octave.github.io/"
+    "verification": "Official GNU Octave project site checked 2026-12-22: Octave is free software under the GNU GPL and supports GNU/Linux, macOS, BSD and Microsoft Windows. Source: https://gnu-octave.github.io/"
   },
   {
     "id": "PSC-009",
