@@ -183,13 +183,13 @@
     "id": "PSC-016",
     "category": "Materials & Molecular Science",
     "name": "XCrySDen",
-    "description": "Crystal/electronic structure visualization",
-    "url": "http://www.xcrysden.org/",
-    "access": "Licence to verify before publication",
+    "description": "3D visualisation of crystal and molecular structures, electron densities, isosurfaces and contour data.",
+    "url": "https://www.xcrysden.org/",
+    "access": "Free and open source; GNU General Public License (GPL). Check the included licence for the exact terms of the distributed release.",
     "level": "Advanced",
-    "platform": "Primarily Linux",
-    "status": "Pre-publication review required",
-    "verification": "The official project address is still listed as http://www.xcrysden.org/, but it could not be reliably opened during this audit. Secondary academic software catalogues identify GPL v2 or later and report cross-platform binaries; confirm the official download and current maintenance status before promoting this entry."
+    "platform": "GNU/Linux; macOS with X11; Windows through Cygwin or WSL",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official XCrySDen homepage checked 2026-12-22: the project describes interactive visualisation of crystalline and molecular structures, isosurfaces and contours; it lists version 1.6.2, released 28 October 2019, and documents GNU/Linux support plus macOS (X11) and Windows (Cygwin or WSL) ports. The official terms state that XCrySDen is released under the GNU General Public License. The displayed latest release date is old, so users should check the official download page and platform-specific instructions before installation. Cite the XCrySDen paper when publishing graphics. Sources: https://www.xcrysden.org/ and https://www.xcrysden.org/Download.html"
   },
   {
     "id": "PSC-017",
@@ -939,13 +939,13 @@
     "id": "PSC-079",
     "category": "Physics & Simulation",
     "name": "Weather Research and Forecasting (WRF) Model",
-    "description": "Community mesoscale atmospheric model for numerical weather prediction and research",
+    "description": "Community mesoscale atmospheric model for numerical weather prediction, atmospheric research and operational forecasting.",
     "url": "https://www.mmm.ucar.edu/models/wrf",
-    "access": "Free research software; licence and distribution terms to review",
+    "access": "Public-domain software; available without fee or charge. Include the UCAR public-domain notice in copies; WRF is a registered UCAR trademark.",
     "level": "Advanced",
-    "platform": "Linux/HPC; compiler, MPI, libraries and data requirements depend on build",
-    "status": "Pre-publication review required",
-    "verification": "Official NSF NCAR/MMM pages identify WRF 4.8.0 as the current version and describe the source as free and open source. The exact software licence and full platform/build requirements still need confirmation before this entry can be marked fully reviewed."
+    "platform": "Primarily Linux/Unix and supported HPC systems; macOS and other configurations depend on compiler and build environment. MPI/OpenMP for parallel builds.",
+    "status": "Official source reviewed — 2026-12-22",
+    "verification": "Official NSF NCAR/MMM and WRF project sources checked 2026-12-22: the current-version page lists WRF 4.8.0. The official public-domain notice states that NCAR/UCAR make no proprietary claims and make WRF available for any person or entity without fee or charge; users are asked to include the notice in copies, and WRF is a registered UCAR trademark. Build requirements include Fortran and C compilers, netCDF-C and netCDF-Fortran; MPI or OpenMP is needed for the corresponding parallel workflows. WPS and real-data workflows may require additional libraries and meteorological/static input data. First-time users are asked to register for usage metrics. Sources: https://www.mmm.ucar.edu/models/wrf, https://www2.mmm.ucar.edu/wrf/site/public_domain_notice.html, https://www2.mmm.ucar.edu/wrf/site/users_guide/compiling.html, and https://www2.mmm.ucar.edu/wrf/site/online_learning/compiling_tutorial.html"
   },
   {
     "id": "PSC-080",
