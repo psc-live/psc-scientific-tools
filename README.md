@@ -6,14 +6,18 @@ A static, data-driven directory for scientific software, online tools, databases
 - `index.html` — directory interface and metadata
 - `styles.css` — responsive navy/cyan visual system
 - `app.js` — search, filters, category cards and detail dialog
-- `tools.json` — 80-entry catalogue (PSC-001 to PSC-080)
+- `tools.json` — 87-entry catalogue (PSC-001 to PSC-087)
 
 ## Deploy with GitHub Pages
 1. In repository Settings → Pages, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
 2. Expected URL: https://psc-live.github.io/psc-scientific-tools/
 
 ## Important editorial status
-The catalogue is a discovery resource, not an endorsement. As of 22 December 2026, all 80 entries have been checked against official project/provider sources. XCrySDen and WRF have now been reviewed; their entries record release, licensing, platform and installation caveats where relevant. A source review does not constitute a legal opinion or an endorsement. Before using or redistributing software, consult the provider's current release notes, exact licence, pricing, operating-system compatibility, and usage restrictions. Each reviewed entry records the source and review date where available.
+The catalogue is a discovery resource, not an endorsement. As of 22 December 2026, all 87 entries have been checked against official project/provider sources. XCrySDen and WRF have now been reviewed; their entries record release, licensing, platform and installation caveats where relevant. A source review does not constitute a legal opinion or an endorsement. Before using or redistributing software, consult the provider's current release notes, exact licence, pricing, operating-system compatibility, and usage restrictions. Each reviewed entry records the source and review date where available.
+
+## Categories
+
+The directory currently contains ten categories, including Medical & Health Physics. The Medical & Health Physics section covers medical imaging, radiotherapy, radiation transport, dosimetry and radiation-protection research tools.
 
 ## Updating the catalogue
-Edit `tools.json`. Preserve unique sequential PSC IDs and valid category names. Keep each record's fields: `id`, `category`, `name`, `description`, `url`, `access`, `level`, `platform`, `status`, `verification`.
+Edit `tools.json`. Preserve unique sequential PSC IDs and valid category names. Keep each record's fields: `id`, `category`, `name`, `description`, `url`, `access`, `level`, `platform`, `status`, `verification`, and `levels` (an array containing one or more of Beginner, Intermediate, Advanced).
