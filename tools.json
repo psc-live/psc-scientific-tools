@@ -1484,5 +1484,83 @@
       "Beginner",
       "Advanced"
     ]
+  },
+  {
+    "id": "PSC-097",
+    "category": "Physics & Simulation",
+    "name": "OpenModelica",
+    "description": "Open-source Modelica-based environment for equation-based modelling, compilation and simulation of dynamic and multi-domain systems, with graphical editing, co-simulation and scripting interfaces.",
+    "url": "https://openmodelica.org/",
+    "access": "Free and open source; OpenModelica components are distributed under AGPL-3.0 and the OSMC Public License. Check component-specific terms.",
+    "level": "Intermediate–Advanced",
+    "platform": "Windows, Linux and macOS; Docker and browser-based environments also available",
+    "status": "Official source reviewed — 2026-12-23",
+    "verification": "Official OpenModelica project and tools pages checked 2026-12-23: the environment supports Modelica modelling, compilation and simulation, OMEdit graphical modelling, OMSimulator co-simulation, notebooks and scripting interfaces. The project identifies AGPLv3 and the OSMC Public License; component-specific terms should be checked. Sources: https://openmodelica.org/ and https://openmodelica.org/useresresources/tools/.",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-098",
+    "category": "Data Analysis & Visualization",
+    "name": "ROOT Data Analysis Framework",
+    "description": "CERN-originated framework for scientific data storage, processing, statistical analysis, histogramming, fitting and visualisation, widely used in high-energy physics and large-scale research.",
+    "url": "https://root.cern.ch/",
+    "access": "Free and open source; consult the current ROOT licence and notices for the applicable release and bundled components.",
+    "level": "Advanced",
+    "platform": "Linux, macOS and Windows; C++ and Python interfaces; Jupyter support",
+    "status": "Official source reviewed — 2026-12-23",
+    "verification": "Official ROOT project pages checked 2026-12-23: ROOT provides scientific data storage, processing, statistical analysis, histogramming, fitting and visualisation, with C++ and Python interfaces and Jupyter support. The project describes itself as open source; consult the current release's licence and third-party notices. Sources: https://root.cern.ch/ and https://root.cern.ch/about/.",
+    "levels": [
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-099",
+    "category": "Data Analysis & Visualization",
+    "name": "Gwyddion",
+    "description": "Modular scientific image and data analysis software focused on scanning probe microscopy, including AFM, STM, MFM and profilometry data visualisation, correction and quantitative analysis.",
+    "url": "https://gwyddion.net/",
+    "access": "Free and open source under the GNU General Public License (GPL).",
+    "level": "Intermediate–Advanced",
+    "platform": "GNU/Linux, Windows and macOS",
+    "status": "Official source reviewed — 2026-12-23",
+    "verification": "Official Gwyddion project website checked 2026-12-23: Gwyddion is a modular SPM data visualisation and analysis application supporting AFM, MFM, STM and related data formats, with levelling, correction, filtering and statistical tools. The project states it is GPL-licensed and supports GNU/Linux, Windows and macOS. Source: https://gwyddion.net/.",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-100",
+    "category": "Materials & Molecular Science",
+    "name": "NAMD",
+    "description": "Parallel molecular-dynamics software for high-performance simulation of large biomolecular systems, including proteins, membranes and other molecular assemblies.",
+    "url": "https://www.ks.uiuc.edu/Research/namd/",
+    "access": "Distributed free of charge with source code; review the official licence and use conditions, particularly for commercial applications.",
+    "level": "Advanced",
+    "platform": "Linux, macOS and Windows; high-performance computing and GPU-enabled environments",
+    "status": "Official source reviewed — 2026-12-23",
+    "verification": "Official Theoretical and Computational Biophysics Group page checked 2026-12-23: NAMD is a parallel molecular-dynamics code designed for high-performance simulation of large biomolecular systems and is distributed free of charge with source code. The project provides platform-specific binaries and build guidance; users should review current licence and use conditions. Source: https://www.ks.uiuc.edu/Research/namd/.",
+    "levels": [
+      "Advanced"
+    ]
+  },
+  {
+    "id": "PSC-101",
+    "category": "Materials & Molecular Science",
+    "name": "VMD — Visual Molecular Dynamics",
+    "description": "Molecular visualisation and analysis program for displaying, animating and analysing large biomolecular systems using 3D graphics, molecular representations and scripting.",
+    "url": "https://www.ks.uiuc.edu/Research/vmd/",
+    "access": "Distributed free of charge with source code; consult official licence, copyright and disclaimer for applicable use conditions.",
+    "level": "Intermediate–Advanced",
+    "platform": "Windows, macOS and Unix-like systems",
+    "status": "Official source reviewed — 2026-12-23",
+    "verification": "Official VMD project page checked 2026-12-23: VMD supports display, animation and analysis of large biomolecular systems with 3D graphics and built-in scripting, and is distributed free of charge with source code for Windows, macOS and Unix-like systems. Review the official licence, copyright and disclaimer before use. Source: https://www.ks.uiuc.edu/Research/vmd/.",
+    "levels": [
+      "Intermediate",
+      "Advanced"
+    ]
   }
 ]
